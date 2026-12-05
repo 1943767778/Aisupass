@@ -12,6 +12,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../providers/apk_install_provider.dart';
 import '../providers/update_download_provider.dart';
+import '../providers/update_proxy_provider.dart';
 
 /// 发现新版本时的提示弹窗。
 ///
@@ -41,6 +42,8 @@ class _UpdatePromptDialog extends HookConsumerWidget {
     final ValueNotifier<bool> useProxy = useState<bool>(true);
     final ValueNotifier<int> progress = useState<int>(-1);
     final ValueNotifier<bool> busy = useState<bool>(false);
+    final ValueNotifier<bool> testingProxy = useState<bool>(false);
+    final String proxyPrefix = ref.watch(selectedUpdateProxyProvider);
 
     Future<void> openReleasePage() async {
       final Uri? uri = Uri.tryParse(
@@ -66,6 +69,7 @@ class _UpdatePromptDialog extends HookConsumerWidget {
           url: update.downloadUrl,
           version: update.version,
           useProxy: useProxy.value,
+          proxyPrefix: proxyPrefix,
           onProgress: (int percent) {
             if (!context.mounted) return;
             progress.value = percent;
@@ -149,21 +153,80 @@ class _UpdatePromptDialog extends HookConsumerWidget {
             ] else
               Padding(
                 padding: EdgeInsets.only(top: 8.h),
-                child: CheckboxListTile(
-                  dense: true,
-                  contentPadding: EdgeInsets.zero,
-                  value: useProxy.value,
-                  onChanged: (bool? value) =>
-                      useProxy.value = value ?? false,
-                  title: Text(
-                    l10n.updateUseProxy,
-                    style: TextStyle(fontSize: 12.5.sp),
-                  ),
-                  subtitle: Text(
-                    l10n.updateUseProxyDesc,
-                    style: TextStyle(fontSize: 10.5.sp),
-                  ),
-                  controlAffinity: ListTileControlAffinity.leading,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: <Widget>[
+                    CheckboxListTile(
+                      dense: true,
+                      contentPadding: EdgeInsets.zero,
+                      value: useProxy.value,
+                      onChanged: (bool? value) =>
+                          useProxy.value = value ?? false,
+                      title: Text(
+                        l10n.updateUseProxy,
+                        style: TextStyle(fontSize: 12.5.sp),
+                      ),
+                      subtitle: Text(
+                        l10n.updateUseProxyDesc,
+                        style: TextStyle(fontSize: 10.5.sp),
+                      ),
+                      controlAffinity: ListTileControlAffinity.leading,
+                    ),
+                    Row(
+                      children: <Widget>[
+                        TextButton.icon(
+                          onPressed: testingProxy.value
+                              ? null
+                              : () async {
+                                  testingProxy.value = true;
+                                  try {
+                                    await ref
+                                        .read(pickFastestUpdateProxyProvider)();
+                                    if (!context.mounted) return;
+                                    ScaffoldMessenger.of(context).showSnackBar(
+                                      SnackBar(
+                                        content: Text(
+                                          l10n.updateProxyTestDone,
+                                        ),
+                                      ),
+                                    );
+                                  } on Object {
+                                    // 测速失败时静默保留当前代理，下载仍会回退直链。
+                                  } finally {
+                                    testingProxy.value = false;
+                                  }
+                                },
+                          icon: testingProxy.value
+                              ? SizedBox(
+                                  width: 12.sp,
+                                  height: 12.sp,
+                                  child: CircularProgressIndicator(
+                                    strokeWidth: 1.6,
+                                  ),
+                                )
+                              : Icon(Icons.speed_rounded, size: 14.sp),
+                          label: Text(
+                            testingProxy.value
+                                ? l10n.updateProxyTesting
+                                : l10n.updateAutoSelectProxy,
+                            style: TextStyle(fontSize: 11.5.sp),
+                          ),
+                        ),
+                        Expanded(
+                          child: Text(
+                            l10n.updateProxyCurrent(proxyPrefix),
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            textAlign: TextAlign.right,
+                            style: TextStyle(
+                              fontSize: 10.sp,
+                              color: context.colorScheme.onSurfaceVariant,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
                 ),
               ),
           ],

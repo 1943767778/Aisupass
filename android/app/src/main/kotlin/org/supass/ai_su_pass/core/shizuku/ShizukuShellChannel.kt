@@ -1,6 +1,5 @@
 package org.supass.ai_su_pass.core.shizuku
 
-import android.content.pm.PackageManager
 import android.os.SystemClock
 import android.util.Log
 import org.supass.ai_su_pass.core.shell.ShellChannel
@@ -37,8 +36,7 @@ internal class ShizukuShellChannel : ShellChannel {
     /** 只读 binder 与权限位，不执行命令、不拉起服务。 */
     override fun status(): ShellStatus {
         val ready = runCatching {
-            Shizuku.pingBinder() &&
-                Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED
+            Shizuku.pingBinder() && ShizukuPermission.isGranted()
         }.getOrDefault(false)
         identity = if (ready) {
             runCatching { Shizuku.getUid().toLong() }.getOrDefault(UNKNOWN_UID)

@@ -6,7 +6,6 @@ import 'package:Aisupass/features/announcement/presentation/widgets/announcement
 import 'package:Aisupass/features/update/data/datasources/update_query_datasource.dart';
 import 'package:Aisupass/features/update/domain/models/app_update.dart';
 import 'package:Aisupass/features/update/presentation/controllers/update_check_controller.dart';
-import 'package:Aisupass/features/update/presentation/providers/update_download_provider.dart';
 import 'package:Aisupass/features/update/presentation/widgets/update_prompt_dialog.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
@@ -49,16 +48,6 @@ class AppStartupCheck extends HookConsumerWidget {
   /// 静默检查更新；发现新版本才弹窗。
   Future<void> _checkUpdate(BuildContext context, WidgetRef ref) async {
     final PackageInfo info = await AppVersion.load();
-
-    // 进入时清掉「版本 <= 当前版本」的旧更新包，避免反复占用存储。
-    // 清理失败不影响后续检查。
-    try {
-      await ref
-          .read(updateDownloadServiceProvider)
-          .cleanOutdatedPacks(info.version);
-    } on Object {
-      // 清理是尽力而为。
-    }
 
     final AppUpdate? latest;
     try {

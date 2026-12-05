@@ -82,6 +82,20 @@ class AppLocalizationsEn extends AppLocalizations {
       'Direct GitHub access often times out; a proxy speeds up the download';
 
   @override
+  String get updateAutoSelectProxy => 'Pick fastest proxy';
+
+  @override
+  String get updateProxyTesting => 'Testing...';
+
+  @override
+  String get updateProxyTestDone => 'Switched to the fastest proxy';
+
+  @override
+  String updateProxyCurrent(String proxy) {
+    return 'Proxy: $proxy';
+  }
+
+  @override
   String updateDownloading(int percent) {
     return 'Downloading $percent%';
   }

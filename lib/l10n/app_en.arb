@@ -39,6 +39,18 @@
   "updateInApp": "Update in app",
   "updateUseProxy": "Use download proxy",
   "updateUseProxyDesc": "Direct GitHub access often times out; a proxy speeds up the download",
+  "updateAutoSelectProxy": "Pick fastest proxy",
+  "updateProxyTesting": "Testing...",
+  "updateProxyTestDone": "Switched to the fastest proxy",
+  "updateProxyCurrent": "Proxy: {proxy}",
+  "@updateProxyCurrent": {
+    "description": "Current download proxy shown in the update dialog",
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
   "updateDownloading": "Downloading {percent}%",
   "@updateDownloading": {
     "placeholders": {

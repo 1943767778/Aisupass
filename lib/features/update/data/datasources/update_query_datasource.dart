@@ -26,25 +26,45 @@ class UpdateQueryDatasource {
   ///
   /// 网络失败或响应缺 `tag_name` / APK 附件时抛 [UpdateCheckException]。
   Future<AppUpdateDto> fetchLatest() async {
-    final Response<dynamic> response;
-    try {
-      response = await _dio.get<dynamic>(
-        AppLinks.releasesApi,
-        options: Options(
-          responseType: ResponseType.json,
-          headers: <String, dynamic>{
-            // GitHub API 未授权时限流更严；带上 Accept 走稳定版响应格式。
-            'Accept': 'application/vnd.github+json',
-          },
-        ),
-      );
-    } on DioException catch (error) {
-      throw UpdateCheckException(UpdateCheckFailure.network, error.message);
+    // 默认先走高速代理；代理不支持 API 路径时（返回 HTML/非 JSON）自动回退直连。
+    // 两个候选都失败才当作网络失败，避免代理节点抖动导致检查更新不可用。
+    Map<String, dynamic>? data;
+    DioException? lastError;
+    for (final bool useProxy in <bool>[true, false]) {
+      final String url = useProxy
+          ? AppLinks.proxied(AppLinks.releasesApi)
+          : AppLinks.releasesApi;
+      try {
+        final Response<dynamic> response = await _dio.get<dynamic>(
+          url,
+          options: Options(
+            responseType: ResponseType.json,
+            headers: <String, dynamic>{
+              // GitHub API 未授权时限流更严；带上 Accept 走稳定版响应格式。
+              'Accept': 'application/vnd.github+json',
+            },
+            // 代理探测不能拖垮启动，超时后立刻回退直连。
+            connectTimeout: useProxy
+                ? const Duration(seconds: 8)
+                : const Duration(seconds: 15),
+            receiveTimeout: useProxy
+                ? const Duration(seconds: 8)
+                : const Duration(seconds: 15),
+          ),
+        );
+        if (response.data is Map<String, dynamic>) {
+          data = response.data as Map<String, dynamic>;
+          break;
+        }
+      } on DioException catch (error) {
+        lastError = error;
+      }
     }
-
-    final dynamic data = response.data;
-    if (data is! Map<String, dynamic>) {
-      throw const UpdateCheckException(UpdateCheckFailure.invalidResponse);
+    if (data == null) {
+      throw UpdateCheckException(
+        UpdateCheckFailure.network,
+        lastError?.message,
+      );
     }
 
     final Object? tag = data['tag_name'];

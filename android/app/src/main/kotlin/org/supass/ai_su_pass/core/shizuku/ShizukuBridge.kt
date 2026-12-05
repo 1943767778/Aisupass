@@ -56,9 +56,7 @@ internal class ShizukuBridge(private val context: Context) : MethodChannel.Metho
                 reason = REASON_NOT_INSTALLED,
             )
         }
-        val granted = runCatching {
-            Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED
-        }.getOrDefault(false)
+        val granted = ShizukuPermission.isGranted()
         if (!granted) {
             return packed(
                 running = true,
@@ -77,7 +75,7 @@ internal class ShizukuBridge(private val context: Context) : MethodChannel.Metho
             val accepted = runCatching {
                 if (!Shizuku.pingBinder()) {
                     false
-                } else if (Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED) {
+                } else if (ShizukuPermission.isGranted()) {
                     true
                 } else {
                     Shizuku.requestPermission(PERMISSION_REQUEST_CODE)

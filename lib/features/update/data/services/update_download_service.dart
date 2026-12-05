@@ -50,10 +50,11 @@ class UpdateDownloadService {
     required String url,
     required String version,
     required bool useProxy,
+    String? proxyPrefix,
     void Function(int percent)? onProgress,
   }) async {
     final String savePath = await targetPath(version);
-    final String proxyUrl = AppLinks.proxied(url);
+    final String proxyUrl = AppLinks.proxied(url, prefix: proxyPrefix);
 
     if (useProxy && proxyUrl != url) {
       try {

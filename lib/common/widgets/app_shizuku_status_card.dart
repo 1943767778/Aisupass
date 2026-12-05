@@ -38,7 +38,8 @@ class AppShizukuStatusCard extends HookConsumerWidget {
       shizukuStatusProvider,
     );
     final ShizukuStatus? status = statusAsync.value;
-    final bool ready = status?.ready ?? false;
+    final bool authorized =
+        status?.serviceRunning == true && status?.granted == true;
 
     final AsyncValue<StellarServiceStatus> stellar = ref.watch(
       stellarServiceStatusProvider,
@@ -58,7 +59,7 @@ class AppShizukuStatusCard extends HookConsumerWidget {
       subtitle = l10n.shizukuStatusReady(status.uid);
     }
 
-    final String hint = !ready
+    final String hint = !authorized
         ? (status == null || status.serviceRunning
             ? l10n.shizukuGrantHint
             : l10n.shizukuNotInstalled)
@@ -67,11 +68,11 @@ class AppShizukuStatusCard extends HookConsumerWidget {
     late final String actionLabel;
     late final IconData actionIcon;
     late final VoidCallback action;
-    if (!ready && (status == null || status.serviceRunning)) {
+    if (!authorized && (status == null || status.serviceRunning)) {
       actionLabel = l10n.shizukuGrantAction;
       actionIcon = Icons.key_rounded;
       action = () => ref.read(shizukuGrantProvider)();
-    } else if (!ready) {
+    } else if (!authorized) {
       actionLabel = l10n.shizukuOpenApp;
       actionIcon = Icons.open_in_new_rounded;
       action = () => ref.read(shizukuOpenAppProvider)();
@@ -89,8 +90,11 @@ class AppShizukuStatusCard extends HookConsumerWidget {
       title: l10n.shizukuCardTitle,
       subtitle: subtitle,
       icon: Icons.android_rounded,
-      isActivated: ready,
-      isLoading: !statusAsync.hasValue && !statusAsync.hasError,
+      // 描边跟随「已授权」文案：uid 只是展示用的附加信息，
+      // 探测失败时不该让已授权状态退化成未激活的灰卡。
+      isActivated: authorized,
+      isLoading: !statusAsync.hasValue,
+      isRefreshing: statusAsync.isLoading,
       onRefresh: () => ref.invalidate(shizukuStatusProvider),
       footer: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,

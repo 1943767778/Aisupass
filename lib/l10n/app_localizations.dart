@@ -230,6 +230,30 @@ abstract class AppLocalizations {
   /// **'国内直连 GitHub 常会超时，代理可加速下载'**
   String get updateUseProxyDesc;
 
+  /// 更新弹窗中测速并选择最快下载代理的按钮
+  ///
+  /// In zh, this message translates to:
+  /// **'自动选择最快代理'**
+  String get updateAutoSelectProxy;
+
+  /// 代理测速进行中的提示
+  ///
+  /// In zh, this message translates to:
+  /// **'正在测速…'**
+  String get updateProxyTesting;
+
+  /// 代理测速完成后的提示
+  ///
+  /// In zh, this message translates to:
+  /// **'已切换到最快代理'**
+  String get updateProxyTestDone;
+
+  /// 更新弹窗展示当前使用的下载代理
+  ///
+  /// In zh, this message translates to:
+  /// **'当前代理：{proxy}'**
+  String updateProxyCurrent(String proxy);
+
   /// 应用内更新的下载进度
   ///
   /// In zh, this message translates to:

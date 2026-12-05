@@ -80,6 +80,20 @@ class AppLocalizationsZh extends AppLocalizations {
   String get updateUseProxyDesc => '国内直连 GitHub 常会超时，代理可加速下载';
 
   @override
+  String get updateAutoSelectProxy => '自动选择最快代理';
+
+  @override
+  String get updateProxyTesting => '正在测速…';
+
+  @override
+  String get updateProxyTestDone => '已切换到最快代理';
+
+  @override
+  String updateProxyCurrent(String proxy) {
+    return '当前代理：$proxy';
+  }
+
+  @override
   String updateDownloading(int percent) {
     return '正在下载 $percent%';
   }

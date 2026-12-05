@@ -101,6 +101,27 @@
   "@updateUseProxyDesc": {
     "description": "下载代理开关的说明"
   },
+  "updateAutoSelectProxy": "自动选择最快代理",
+  "@updateAutoSelectProxy": {
+    "description": "更新弹窗中测速并选择最快下载代理的按钮"
+  },
+  "updateProxyTesting": "正在测速…",
+  "@updateProxyTesting": {
+    "description": "代理测速进行中的提示"
+  },
+  "updateProxyTestDone": "已切换到最快代理",
+  "@updateProxyTestDone": {
+    "description": "代理测速完成后的提示"
+  },
+  "updateProxyCurrent": "当前代理：{proxy}",
+  "@updateProxyCurrent": {
+    "description": "更新弹窗展示当前使用的下载代理",
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
   "updateDownloading": "正在下载 {percent}%",
   "@updateDownloading": {
     "description": "应用内更新的下载进度",

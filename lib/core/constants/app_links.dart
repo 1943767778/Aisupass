@@ -18,15 +18,26 @@ class AppLinks {
   static const String releasesApi =
       'https://api.github.com/repos/1943767778/Aisupass/releases/latest';
 
-  /// 应用内更新走 GitHub 下载代理时的前缀。
-  ///
-  /// 直连 `github.com` 在国内经常超时，这里用一个公开代理转发
-  /// release 附件；下载失败时会自动回退到直链。
-  static const String downloadProxyPrefix = 'https://gh-proxy.com/';
+  /// 默认 GitHub 加速代理：检查更新与下载都优先走它。
+  static const String defaultProxyPrefix = 'https://ghgo.de5.net/';
 
-  /// 把 release 附件直链转成代理地址。
-  static String proxied(String url) =>
-      url.startsWith('http') ? '$downloadProxyPrefix$url' : url;
+  /// 可测速的代理候选；第一项即默认代理。
+  ///
+  /// 直连 `github.com` / `api.github.com` 在国内经常超时，全部候选都用
+  /// 「前缀 + GitHub 原始链接」的形式拼接。任一代理失败都会回退直链。
+  static const List<String> proxyCandidates = <String>[
+    defaultProxyPrefix,
+    'https://gh-proxy.com/',
+    'https://ghfast.top/',
+  ];
+
+  /// 把 GitHub 链接转成代理地址；[prefix] 为空时用默认代理。
+  static String proxied(String url, {String? prefix}) {
+    final String chosen = (prefix ?? '').trim().isEmpty
+        ? defaultProxyPrefix
+        : prefix!.trim();
+    return url.startsWith('http') ? '$chosen$url' : url;
+  }
 
   /// 设置页「官网」行的图标：应用自身图标（彩色，无模糊滤镜版本）。
   static const String appIconAsset = 'assets/images/branding/app_icon_flat.svg';
