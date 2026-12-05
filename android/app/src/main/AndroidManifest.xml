@@ -1,0 +1,107 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- AI 对话与模型列表请求依赖网络访问 -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- 无线调试配对：NsdManager(mDNS) 发现 adb-tls-pairing / adb-tls-connect 服务 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <!-- 应用内更新：把下载好的 APK 交给系统安装器 -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <!-- 配对码输入通知：配对码必须在通知栏输入（切屏会让系统配对对话框失效），
+         API 33+ 无此权限时 notify() 会被静默丢弃，整条配对路径开不了头 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <!-- root 管理器列表：getInstalledApplications 在 Android 11+ 受包可见性限制，
+         没有这个权限扫出来的列表是空的，用户就选不到已装的管理器 -->
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <!-- 开机自启：接收 LOCKED_BOOT_COMPLETED / BOOT_COMPLETED -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <!-- 开机执行期间按住 CPU，避免跑到一半被系统休眠打断 -->
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <!-- largeHeap：解析 boot.img 需把上百 MB 的镜像和解压结果同时放内存 -->
+    <!-- 内置浏览器需要打开 http 站点：大量 ROM / 固件站仍是明文协议，
+         targetSdk 28+ 默认拦截，不放开会直接白屏 -->
+    <application
+        android:label="Aisupass"
+        android:name="${applicationName}"
+        android:largeHeap="true"
+        android:usesCleartextTraffic="true"
+        android:icon="@mipmap/ic_launcher">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+        <!-- Shizuku 授权：provider 让 Shizuku 应用发现本应用并下发 shell binder。
+             authority 必须用 applicationId 前缀，多个用 Shizuku 的应用才不会冲突。 -->
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="${applicationId}.shizuku"
+            android:multiprocess="false"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+        <!-- 应用内更新：把外部目录里下载好的 APK 以 content:// 交给系统安装器 -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <!-- 开机自启。默认禁用，唯一开关是组件启用态；
+             directBootAware 才能在用户解锁前读到 DE 存储。 -->
+        <receiver
+            android:name=".boot.DirtyFragBootReceiver"
+            android:directBootAware="true"
+            android:enabled="false"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <!-- Shizuku：跳转 Shizuku 应用需要包可见性 -->
+        <package android:name="moe.shizuku.privileged.api" />
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <!-- url_launcher：打开浏览器访问内置服务站点 -->
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="http"/>
+        </intent>
+    </queries>
+</manifest>

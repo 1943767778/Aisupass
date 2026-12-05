@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 应用内更新包存放目录：getExternalStorageDirectory()/Aisupass/updates -->
+    <external-path name="updates" path="Aisupass/updates/" />
+    <!-- 兜底：应用外部私有目录（getExternalFilesDir） -->
+    <external-files-path name="external_files" path="." />
+    <!-- 兜底：应用内部缓存目录 -->
+    <cache-path name="cache" path="." />
+</paths>

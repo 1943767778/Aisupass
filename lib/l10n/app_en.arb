@@ -1,0 +1,2090 @@
+{
+  "@@locale": "en",
+  "appName": "AiSuPass",
+  "homeTitle": "Home",
+  "settingsTitle": "Settings",
+  "settingsGeneralSection": "General",
+  "settingsAppearanceSection": "Appearance",
+  "settingsAboutSection": "About",
+  "settingsAboutVersionTitle": "Version",
+  "updateCheckTitle": "Check for Updates",
+  "updateCurrentVersion": "Current version {version} ({buildNumber})",
+  "@updateCurrentVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "buildNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "updateAvailableTitle": "New Version Available",
+  "updateAvailableVersion": "Version {version}",
+  "@updateAvailableVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateNotesTitle": "What's New",
+  "updateNotesFallback": "No release notes",
+  "updateNow": "Update Now",
+  "updateLater": "Later",
+  "updateLatest": "You're up to date",
+  "updateCheckFailed": "Failed to check for updates. Try again later.",
+  "updateNotConfigured": "Update endpoint not configured",
+  "updateOpenPage": "Open release page",
+  "updateInApp": "Update in app",
+  "updateUseProxy": "Use download proxy",
+  "updateUseProxyDesc": "Direct GitHub access often times out; a proxy speeds up the download",
+  "updateDownloading": "Downloading {percent}%",
+  "@updateDownloading": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "updateDownloadFailed": "Download failed. Check your connection or use the release page.",
+  "updateInstalling": "Download complete, installing…",
+  "updateNeedUnknownSource": "Allow installing unknown apps to finish the update",
+  "updateGrantPermission": "Grant access",
+  "announcementTitle": "Latest Notice",
+  "announcementClose": "Got it",
+  "settingsAboutRepoTitle": "Repository",
+  "settingsAboutLicenseTitle": "License",
+  "settingsAboutLicenseSubtitle": "GNU GPL v3.0 (original author credited)",
+  "openSourceLicensePageTitle": "Licenses",
+  "licenseDocProjectTitle": "Project License",
+  "licenseDocThirdPartyTitle": "Third-party",
+  "licenseDocApacheTitle": "Apache-2.0",
+  "licenseDocGpl2Title": "GPL-2.0",
+  "settingsAboutThirdPartyTitle": "Third-party Notices",
+  "settingsAboutThirdPartySubtitle": "Component credits and licenses",
+  "openSourceLicenseLoadFailed": "Failed to load license text",
+  "themeModeTitle": "Theme Mode",
+  "themeModeSystem": "System",
+  "themeModeLight": "Light",
+  "themeModeDark": "Dark",
+  "themeColorTitle": "Accent Color",
+  "aiTitle": "AI",
+  "activated": "Activated",
+  "notActivated": "Not Activated",
+  "rootTitle": "ROOT",
+  "adbTitle": "ADB",
+  "statusDetecting": "Detecting",
+  "adbActivatedWithType": "Activated ({types})",
+  "@adbActivatedWithType": {
+    "placeholders": {
+      "types": {
+        "type": "String"
+      }
+    }
+  },
+  "adbTypeWifi": "Wi-Fi",
+  "adbTypeUsb": "USB",
+  "adbWifiOff": "Wireless debugging is off",
+  "adbGoEnableWifi": "Turn on wireless debugging",
+  "adbWifiOffHintFirst": "Come back here and enter the pairing code",
+  "adbWifiOffHintPaired": "It reconnects automatically once enabled",
+  "adbReconnecting": "Reconnecting…",
+  "adbWifiDetectedConnected": "Wireless debugging enabled; reconnected",
+  "listSeparator": ", ",
+  "refreshTooltip": "Refresh",
+  "deviceInfoTitle": "Device Info",
+  "deviceInfoCopy": "Copy",
+  "deviceInfoCopied": "Copied to clipboard",
+  "deviceInfoUnavailable": "Failed to read device info",
+  "deviceOsVersion": "OS Version",
+  "deviceApiLevel": "API Level",
+  "deviceModel": "Device Model",
+  "deviceCpuAbi": "CPU Architecture",
+  "deviceKernelVersion": "Kernel Version",
+  "deviceSecurityPatch": "Android Security Update",
+  "deviceBaseband": "Baseband Version",
+  "deviceBuildNumber": "Build Number",
+  "deviceSotaVersion": "SOTA Version",
+  "deviceSelinux": "SELinux",
+  "deviceAppVersion": "App Version",
+  "settingsAiSection": "AI",
+  "aiConfigEntrySubtitle": "Manage model providers and API keys",
+  "aiConfigTitle": "AI Configurations",
+  "aiConfigNew": "New Configuration",
+  "aiConfigCurrent": "Active",
+  "aiConfigList": "Configurations",
+  "aiConfigEmpty": "No AI configuration yet. Tap + in the top right to create one.",
+  "aiConfigBuiltin": "Built-in",
+  "aiConfigBuiltinHint": "The built-in endpoint is fixed. Enter your API key, then refresh to load models.",
+  "aiConfigGetKey": "Get API Key",
+  "aiBuiltinGetKey": "Get key in app",
+  "@aiBuiltinGetKey": {
+    "description": "Primary button on the built-in notice: open the in-app login page to fetch a key"
+  },
+  "aiBuiltinGroupUnbound": "Group: not bound",
+  "@aiBuiltinGroupUnbound": {
+    "description": "Shown when the built-in config has no bound group"
+  },
+  "aiBuiltinCurrentGroup": "Group: {name}",
+  "@aiBuiltinCurrentGroup": {
+    "description": "Shown when the built-in config has a bound group",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "aiBuiltinLoginTitle": "Sign in to Muxue",
+  "@aiBuiltinLoginTitle": {
+    "description": "Title of the in-app login page"
+  },
+  "aiBuiltinLoginDesktopUnsupported": "The in-app browser is available on Android only. Sign in with a system browser, then enter the API key here.",
+  "@aiBuiltinLoginDesktopUnsupported": {
+    "description": "Shown on non-Android platforms when opening the in-app login page"
+  },
+  "aiBuiltinOpenSite": "Open sign-in page",
+  "@aiBuiltinOpenSite": {
+    "description": "Open the panel sign-in page in a system browser"
+  },
+  "aiBuiltinLoginGuideTitle": "Register or sign in here",
+  "@aiBuiltinLoginGuideTitle": {
+    "description": "Title of the guide bar on the in-app login page"
+  },
+  "aiBuiltinLoginGuideBody": "Email must be QQ / Gmail / 163. Make sure the account has credit. Existing accounts can sign in directly.",
+  "@aiBuiltinLoginGuideBody": {
+    "description": "Body of the guide bar on the in-app login page"
+  },
+  "aiBuiltinLoginDetected": "Signed in, loading groups",
+  "@aiBuiltinLoginDetected": {
+    "description": "Progress text after the access token is captured"
+  },
+  "aiBuiltinCreating": "Creating key",
+  "@aiBuiltinCreating": {
+    "description": "Progress text while creating the key"
+  },
+  "aiBuiltinLoginDoneTitle": "Key saved to the built-in config",
+  "@aiBuiltinLoginDoneTitle": {
+    "description": "Status bar title after the in-app login flow succeeds"
+  },
+  "aiBuiltinLoginFailedTitle": "Action not completed",
+  "@aiBuiltinLoginFailedTitle": {
+    "description": "Status bar title when the in-app login flow fails"
+  },
+  "aiBuiltinLoginLoadFailed": "Page failed to load",
+  "@aiBuiltinLoginLoadFailed": {
+    "description": "Main document of the in-app login page failed to load"
+  },
+  "aiBuiltinLoginLoadTimeout": "Page load timed out. Check your network and retry.",
+  "@aiBuiltinLoginLoadTimeout": {
+    "description": "In-app login page load timeout"
+  },
+  "aiBuiltinRetry": "Retry",
+  "@aiBuiltinRetry": {
+    "description": "Retry button after a failure"
+  },
+  "aiBuiltinReload": "Reload page",
+  "@aiBuiltinReload": {
+    "description": "Reload the in-app login page"
+  },
+  "aiBuiltinCancel": "Cancel",
+  "@aiBuiltinCancel": {
+    "description": "Cancel button of the in-app login flow"
+  },
+  "aiBuiltinContinue": "Continue",
+  "@aiBuiltinContinue": {
+    "description": "Continue with the captured token when choosing a group and model"
+  },
+  "aiBuiltinPlatformTitle": "Choose a provider",
+  "@aiBuiltinPlatformTitle": {
+    "description": "Title of the provider picker sheet"
+  },
+  "aiBuiltinPlatformSearchHint": "Search providers",
+  "@aiBuiltinPlatformSearchHint": {
+    "description": "Search placeholder of the provider picker sheet"
+  },
+  "aiBuiltinPlatformEmpty": "No providers available. You can enter a key manually.",
+  "@aiBuiltinPlatformEmpty": {
+    "description": "Shown when no provider is available"
+  },
+  "aiBuiltinPlatformMeta": "{groups} groups · {models} models",
+  "@aiBuiltinPlatformMeta": {
+    "description": "Provider row subtitle: group count and model count",
+    "placeholders": {
+      "groups": {
+        "type": "int"
+      },
+      "models": {
+        "type": "int"
+      }
+    }
+  },
+  "aiBuiltinGroupTitle": "Choose a group",
+  "@aiBuiltinGroupTitle": {
+    "description": "Title of the group picker sheet"
+  },
+  "aiBuiltinGroupSearchHint": "Search groups",
+  "@aiBuiltinGroupSearchHint": {
+    "description": "Search placeholder of the group picker sheet"
+  },
+  "aiBuiltinGroupEmpty": "No groups under this provider. Go back and pick another provider.",
+  "@aiBuiltinGroupEmpty": {
+    "description": "Shown when the selected provider has no group"
+  },
+  "aiBuiltinMonitorHint": "Groups differ a lot in stability. Check the channel status first and pick the group with the most green (online) nodes.",
+  "@aiBuiltinMonitorHint": {
+    "description": "Tip at the top of the group picker: check channel status before choosing"
+  },
+  "aiBuiltinMonitorOpen": "Channel status",
+  "@aiBuiltinMonitorOpen": {
+    "description": "Button that opens the public channel status board"
+  },
+  "aiBuiltinGroupExclusive": "Exclusive",
+  "@aiBuiltinGroupExclusive": {
+    "description": "Badge on exclusive groups"
+  },
+  "aiBuiltinGroupMeta": "rate x{rate} · {count} models",
+  "@aiBuiltinGroupMeta": {
+    "description": "Group row subtitle: rate multiplier and model count",
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiBuiltinModelTitle": "Choose a model",
+  "@aiBuiltinModelTitle": {
+    "description": "Title of the model picker sheet"
+  },
+  "aiBuiltinModelSearchHint": "Search models",
+  "@aiBuiltinModelSearchHint": {
+    "description": "Search placeholder of the model picker sheet"
+  },
+  "aiBuiltinModelEmpty": "No model in this group. Go back and pick another group.",
+  "@aiBuiltinModelEmpty": {
+    "description": "Shown when the selected group has no model"
+  },
+  "aiBuiltinCopyKey": "Copy key",
+  "@aiBuiltinCopyKey": {
+    "description": "Copy the generated key"
+  },
+  "aiBuiltinKeyCopied": "Key copied",
+  "@aiBuiltinKeyCopied": {
+    "description": "Shown after the key is copied to the clipboard"
+  },
+  "aiBuiltinFinish": "Done",
+  "@aiBuiltinFinish": {
+    "description": "Finish the in-app login flow and return to the edit page"
+  },
+  "aiBuiltinCreateInWeb": "Create manually on the web",
+  "@aiBuiltinCreateInWeb": {
+    "description": "Fallback that opens the web key page when automatic creation fails"
+  },
+  "aiBuiltinWalletTitle": "Account credit",
+  "@aiBuiltinWalletTitle": {
+    "description": "Title of the credit card on the built-in config edit page"
+  },
+  "aiBuiltinWalletBalance": "Current credit",
+  "@aiBuiltinWalletBalance": {
+    "description": "Label of the amount on the credit card"
+  },
+  "aiBuiltinWalletLow": "Credit is low. Top up soon or requests will start failing.",
+  "@aiBuiltinWalletLow": {
+    "description": "Red warning shown when credit is below the threshold"
+  },
+  "aiBuiltinWalletGetCredit": "Get credit",
+  "@aiBuiltinWalletGetCredit": {
+    "description": "Text button that opens the credit guide document"
+  },
+  "aiBuiltinWalletRedeem": "Redeem code",
+  "@aiBuiltinWalletRedeem": {
+    "description": "Button that opens the redeem code dialog"
+  },
+  "aiBuiltinWalletRefresh": "Refresh credit",
+  "@aiBuiltinWalletRefresh": {
+    "description": "Button that re-fetches the current credit"
+  },
+  "aiBuiltinWalletFailed": "Failed to load credit",
+  "@aiBuiltinWalletFailed": {
+    "description": "Fallback message when the credit request fails"
+  },
+  "aiBuiltinWalletRelogin": "Sign in again",
+  "@aiBuiltinWalletRelogin": {
+    "description": "Entry back to the in-app login page after a credit failure"
+  },
+  "aiBuiltinWalletRedeemTitle": "Redeem code",
+  "@aiBuiltinWalletRedeemTitle": {
+    "description": "Title of the redeem code dialog"
+  },
+  "aiBuiltinWalletRedeemHint": "Enter the redeem code",
+  "@aiBuiltinWalletRedeemHint": {
+    "description": "Placeholder of the redeem code field"
+  },
+  "aiBuiltinWalletRedeemConfirm": "Redeem",
+  "@aiBuiltinWalletRedeemConfirm": {
+    "description": "Confirm button of the redeem code dialog"
+  },
+  "aiBuiltinWalletRedeemSuccess": "Redeemed. Credit refreshed.",
+  "@aiBuiltinWalletRedeemSuccess": {
+    "description": "Shown after a redeem code succeeds"
+  },
+  "aiBuiltinWalletRedeemFailed": "Redeem failed: {message}",
+  "@aiBuiltinWalletRedeemFailed": {
+    "description": "Shown when redeeming a code fails",
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "aiBuiltinChangeGroup": "Switch group",
+  "@aiBuiltinChangeGroup": {
+    "description": "Move the key bound to the built-in config to another group"
+  },
+  "aiBuiltinChangeGroupNoKey": "Get the key first, then you can switch groups",
+  "@aiBuiltinChangeGroupNoKey": {
+    "description": "Shown when switching groups without a session or a key"
+  },
+  "aiBuiltinChangeGroupSuccess": "Switched to {name}",
+  "@aiBuiltinChangeGroupSuccess": {
+    "description": "Shown when the group is switched and the current model still works",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "aiBuiltinChangeGroupNeedModel": "Switched to {name}. Pick a model again.",
+  "@aiBuiltinChangeGroupNeedModel": {
+    "description": "Shown when the group is switched but the current model is gone",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "aiBuiltinChangeGroupFailed": "Failed to switch group: {message}",
+  "@aiBuiltinChangeGroupFailed": {
+    "description": "Fallback message when switching groups fails",
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "aiKeyFormatTitle": "Key may be in the wrong format",
+  "@aiKeyFormatTitle": {
+    "description": "Dialog title when the API key does not start with sk-"
+  },
+  "aiKeyFormatBody": "The key you entered does not start with sk-, so it may not work. Get one in one tap with Muxue AI instead of finding a key yourself.",
+  "@aiKeyFormatBody": {
+    "description": "Dialog body when the API key does not start with sk-"
+  },
+  "aiKeyFormatGoBuiltin": "Open Muxue AI settings",
+  "@aiKeyFormatGoBuiltin": {
+    "description": "Primary action of the key format dialog: open the built-in Muxue AI config"
+  },
+  "aiKeyFormatSkip": "Not now",
+  "@aiKeyFormatSkip": {
+    "description": "Secondary action of the key format dialog: keep the user's own key"
+  },
+  "aiProbeNotOkTitle": "Status code is not 200",
+  "@aiProbeNotOkTitle": {
+    "description": "Dialog title when the pre-save connectivity test returns a non-200 status"
+  },
+  "aiProbeNotOkBody": "The test returned status code {code}. The current group's channels may be unhealthy. View channel status?",
+  "@aiProbeNotOkBody": {
+    "description": "Dialog body when the pre-save connectivity test returns a non-200 status",
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "aiProbeSaveAnyway": "Save anyway",
+  "@aiProbeSaveAnyway": {
+    "description": "Secondary action of the non-200 dialog: skip the check and save"
+  },
+  "aiConfigUse": "Use",
+  "aiConfigSwitched": "Configuration switched",
+  "aiConfigDelete": "Delete",
+  "aiConfigDeleteConfirm": "Delete configuration \"{name}\"?",
+  "@aiConfigDeleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "aiConfigDeleted": "Configuration deleted",
+  "aiConfigEditTitle": "Edit Configuration",
+  "aiDelete": "Delete",
+  "aiCancel": "Cancel",
+  "aiReset": "Reset",
+  "@aiReset": {
+    "description": "Generic reset button"
+  },
+  "aiApiKeyMissing": "API key not set",
+  "aiModelUnset": "No model selected",
+  "aiConnectionSection": "Connection",
+  "aiConfigName": "Configuration Name",
+  "aiConfigNameHint": "e.g. DeepSeek Main",
+  "aiBaseUrl": "API Base URL",
+  "aiBaseUrlHint": "https://api.deepseek.com/v1",
+  "aiApiKey": "API Key",
+  "aiApiKeyHint": "sk-...",
+  "aiApiType": "Protocol",
+  "aiModelName": "Model",
+  "aiModelHint": "Fetch the model list first",
+  "aiModelRequired": "Fetch the model list first",
+  "aiModelPickHint": "Pick a model from the fetched list",
+  "aiModelSelect": "Select Model",
+  "aiModelSearch": "Search models",
+  "aiModelEmpty": "No matching models",
+  "aiModelLoad": "Fetch Models",
+  "aiModelLoadFailed": "Failed to fetch models: {message}",
+  "@aiModelLoadFailed": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "aiAdvancedSection": "Advanced",
+  "aiAdvancedHint": "Max output tokens and temperature; leave blank for server defaults",
+  "aiMaxTokens": "Max Output Tokens",
+  "aiMaxTokensHint": "Leave blank for default",
+  "aiTemperature": "Temperature",
+  "aiTemperatureHint": "0 - 2, leave blank for default",
+  "aiConnIdle": "Connectivity is verified before saving",
+  "aiConnTesting": "Verifying connection…",
+  "aiConnOk": "Connected, {count} models available",
+  "@aiConnOk": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiConnFailed": "Connection failed: {message}",
+  "@aiConnFailed": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "aiSave": "Save",
+  "aiSaveSuccess": "Configuration saved",
+  "aiSaveFailed": "Failed to save: {message}",
+  "@aiSaveFailed": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "aiFieldRequired": "This field is required",
+  "aiInvalidUrl": "Enter an address starting with http:// or https://",
+  "aiTestTitle": "Test",
+  "aiTestHint": "Send a test message and watch the response stream in.",
+  "aiTestMessageLabel": "Test message",
+  "aiTestMessageDefault": "Hi",
+  "aiTestSend": "Send",
+  "aiTestStateStreaming": "Streaming",
+  "aiTestStateSuccess": "Success",
+  "aiTestStateFailed": "Failed",
+  "aiTestStateUnknown": "No response",
+  "aiTestDuration": "Duration",
+  "aiTestReply": "Reply",
+  "aiTestError": "Error",
+  "aiTestRaw": "Raw response",
+  "aiTestCopy": "Copy",
+  "aiTestCopied": "Copied to clipboard",
+  "aiTestNoKey": "Enter the API key first",
+  "aiTestNoModel": "Select a model first",
+  "aiTestChunks": "chunks",
+  "aiTestFirstToken": "first token",
+  "aiTestNotStreamed": "not streamed",
+  "aiErrorAuth": "Invalid API key or insufficient permission (HTTP {code})",
+  "@aiErrorAuth": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "aiErrorNotFound": "Endpoint not found, check the API URL (HTTP 404)",
+  "aiErrorHttp": "Request failed (HTTP {code}): {message}",
+  "@aiErrorHttp": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      },
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "aiErrorNetwork": "Network request failed: {message}",
+  "@aiErrorNetwork": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTitle": "Chat",
+  "chatInputHint": "Describe your device, or ask anything",
+  "@chatInputHint": {
+    "description": "Composer placeholder"
+  },
+  "chatSend": "Send",
+  "@chatSend": {
+    "description": "Send button"
+  },
+  "chatStop": "Stop",
+  "@chatStop": {
+    "description": "Stop button while streaming"
+  },
+  "chatNewSession": "New chat",
+  "@chatNewSession": {
+    "description": "Clear the current conversation"
+  },
+  "chatReasoning": "Reasoning",
+  "@chatReasoning": {
+    "description": "Reasoning card title"
+  },
+  "chatThinking": "Thinking…",
+  "@chatThinking": {
+    "description": "Reasoning card title while streaming"
+  },
+  "chatThought": "Thought for a while",
+  "@chatThought": {
+    "description": "Reasoning card title after finishing"
+  },
+  "chatToolRunning": "Running",
+  "@chatToolRunning": {
+    "description": "Tool call running status"
+  },
+  "chatToolSucceeded": "Done",
+  "@chatToolSucceeded": {
+    "description": "Tool call succeeded status"
+  },
+  "chatToolFailed": "Failed",
+  "@chatToolFailed": {
+    "description": "Tool call failed status"
+  },
+  "chatToolArguments": "Arguments",
+  "@chatToolArguments": {
+    "description": "Tool call arguments section title"
+  },
+  "chatToolResult": "Result",
+  "@chatToolResult": {
+    "description": "Tool call result section title"
+  },
+  "chatCopied": "Copied to clipboard",
+  "@chatCopied": {
+    "description": "Copy success toast"
+  },
+  "chatNoticeAwaitingUser": "Waiting for you to finish above, then continuing",
+  "@chatNoticeAwaitingUser": {
+    "description": "工具渲染了需要用户操作的组件，本轮挂起"
+  },
+  "chatNoticeEmptyReply": "The model returned no content",
+  "@chatNoticeEmptyReply": {
+    "description": "Empty reply notice"
+  },
+  "chatIssueNoConfig": "Finish setting up an AI config first",
+  "@chatIssueNoConfig": {
+    "description": "No AI config available"
+  },
+  "chatErrorGoConfig": "Open AI settings",
+  "@chatErrorGoConfig": {
+    "description": "Button on a chat error notice (low balance, invalid key, etc.) that opens the built-in AI config"
+  },
+  "chatErrorShowRaw": "Show raw response",
+  "@chatErrorShowRaw": {
+    "description": "Expands the raw server response on a chat error notice"
+  },
+  "chatErrorHideRaw": "Hide raw response",
+  "@chatErrorHideRaw": {
+    "description": "Collapses the raw server response on a chat error notice"
+  },
+  "chatEmptyTitle": "AISUPASS",
+  "@chatEmptyTitle": {
+    "description": "Empty conversation title"
+  },
+  "chatEmptyHint": "Tell me what you need and I'll work out the best escalation path",
+  "@chatEmptyHint": {
+    "description": "Empty conversation hint"
+  },
+  "chatSuggestionRom": "Find the ROM package for my device",
+  "@chatSuggestionRom": {
+    "description": "Suggestion: find the ROM package"
+  },
+  "chatSuggestionEscalation": "Analyze the escalation options for my device",
+  "@chatSuggestionEscalation": {
+    "description": "Suggestion: analyze escalation options"
+  },
+  "chatSuggestionSupport": "Get technical support",
+  "@chatSuggestionSupport": {
+    "description": "Suggestion button that opens the community group"
+  },
+  "chatSessions": "Conversations",
+  "chatSessionEmpty": "No conversations",
+  "chatGenerating": "Generating…",
+  "@chatGenerating": {
+    "description": "Status of a conversation that is still streaming"
+  },
+  "chatSessionReady": "\"{title}\" is ready",
+  "@chatSessionReady": {
+    "description": "Notice shown when a background conversation finishes",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "chatUntitled": "Untitled",
+  "chatRename": "Rename",
+  "chatRenameHint": "Enter a conversation name",
+  "chatDeleteSession": "Delete conversation",
+  "chatDeleteConfirm": "This cannot be undone. Delete \"{title}\"?",
+  "@chatDeleteConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "chatJustNow": "Just now",
+  "chatMinutesAgo": "{count}m ago",
+  "@chatMinutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatHoursAgo": "{count}h ago",
+  "@chatHoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDaysAgo": "{count}d ago",
+  "@chatDaysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatToolGroupSummary": "{count} tools executed",
+  "@chatToolGroupSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatToolMoreLines": "Show all {count} lines",
+  "@chatToolMoreLines": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatToolCollapse": "Collapse",
+  "chatCodeLabel": "Code",
+  "chatCodeExpand": "Show all",
+  "@chatCodeExpand": {
+    "description": "用户气泡-长代码块展开"
+  },
+  "chatCodeLines": "{lines} lines",
+  "@chatCodeLines": {
+    "description": "用户气泡-代码块行数",
+    "placeholders": {
+      "lines": {
+        "type": "int"
+      }
+    }
+  },
+  "chatImageLabel": "Image",
+  "chatToolReadDevice": "Read device info",
+  "chatToolCheckRoot": "Check ROOT status",
+  "chatToolCheckAdb": "Check ADB status",
+  "@chatToolCheckAdb": {
+    "description": "工具动作名-get_adb_status"
+  },
+  "chatToolExecAdbShell": "Run adb shell command",
+  "@chatToolExecAdbShell": {
+    "description": "工具动作名-adb_shell_exec"
+  },
+  "chatToolRequestAdbPairing": "Request wireless debugging pairing",
+  "@chatToolRequestAdbPairing": {
+    "description": "工具动作名-adb_pairing_request"
+  },
+  "chatToolReadStellarStatus": "Read Stellar service status",
+  "@chatToolReadStellarStatus": {
+    "description": "工具动作名-stellar_service_status"
+  },
+  "chatToolExecStellarShell": "Run Stellar command",
+  "@chatToolExecStellarShell": {
+    "description": "工具动作名-stellar_shell_exec"
+  },
+  "chatToolWebSearch": "Search the web",
+  "@chatToolWebSearch": {
+    "description": "工具动作名-web_search"
+  },
+  "chatToolCoolapkLogin": "Check Coolapk sign-in",
+  "@chatToolCoolapkLogin": {
+    "description": "工具动作名-coolapk_login"
+  },
+  "chatToolCoolapkSearch": "Search Coolapk",
+  "@chatToolCoolapkSearch": {
+    "description": "工具动作名-coolapk_search"
+  },
+  "chatToolCoolapkFeedDetail": "Read Coolapk post body",
+  "@chatToolCoolapkFeedDetail": {
+    "description": "工具动作名-coolapk_feed_detail"
+  },
+  "chatToolCoolapkFeedAllReplies": "Read all Coolapk comments",
+  "@chatToolCoolapkFeedAllReplies": {
+    "description": "工具动作名-coolapk_feed_all_replies"
+  },
+  "chatToolCoolapkOfferDownload": "Offer Coolapk download links",
+  "@chatToolCoolapkOfferDownload": {
+    "description": "工具动作名-coolapk_offer_download"
+  },
+  "chatCoolapkNoReplies": "No comments on this post",
+  "@chatCoolapkNoReplies": {
+    "description": "酷安评论卡片-评论列表为空时的标题"
+  },
+  "chatCoolapkNoRepliesHint": "The comment list came back empty. Open the original post to check for new replies.",
+  "@chatCoolapkNoRepliesHint": {
+    "description": "酷安评论卡片-评论列表为空时的说明"
+  },
+  "chatCoolapkOpenPost": "Open in Coolapk",
+  "@chatCoolapkOpenPost": {
+    "description": "酷安帖子卡片-跳转按钮"
+  },
+  "chatCoolapkOpenFailed": "Coolapk not installed or failed to open, link copied",
+  "@chatCoolapkOpenFailed": {
+    "description": "酷安卡片-跳转失败提示"
+  },
+  "chatCoolapkCaptchaTitle": "Coolapk wants a captcha",
+  "@chatCoolapkCaptchaTitle": {
+    "description": "酷安风控卡片-标题"
+  },
+  "chatCoolapkCaptchaHint": "Coolapk put a captcha wall on its post detail endpoint. Clear it once and post bodies plus comments read normally.",
+  "@chatCoolapkCaptchaHint": {
+    "description": "酷安风控卡片-说明"
+  },
+  "chatCoolapkCaptchaAction": "Verify",
+  "@chatCoolapkCaptchaAction": {
+    "description": "酷安风控卡片-按钮"
+  },
+  "chatCoolapkCaptchaPassedTitle": "Verification passed",
+  "@chatCoolapkCaptchaPassedTitle": {
+    "description": "酷安风控卡片-验证通过后的标题"
+  },
+  "chatCoolapkCaptchaPassedHint": "Continuing to read the post, no further action needed.",
+  "@chatCoolapkCaptchaPassedHint": {
+    "description": "酷安风控卡片-验证通过后的说明"
+  },
+  "chatCoolapkCaptchaPassedAction": "Passed",
+  "@chatCoolapkCaptchaPassedAction": {
+    "description": "酷安风控卡片-验证通过后的按钮文案"
+  },
+  "chatCoolapkRomFound": "Found {count} download links",
+  "@chatCoolapkRomFound": {
+    "description": "酷安下载卡片-标题，带地址数量",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatCoolapkDownloadFailed": "Cannot open directly, link copied",
+  "@chatCoolapkDownloadFailed": {
+    "description": "酷安下载卡片-打开失败提示"
+  },
+  "chatCoolapkLoginRequiredTitle": "Coolapk login required",
+  "@chatCoolapkLoginRequiredTitle": {
+    "description": "酷安登录提示卡片-标题"
+  },
+  "chatCoolapkLoginRequiredHint": "This content needs a Coolapk account. Sign in, then ask me to retry.",
+  "@chatCoolapkLoginRequiredHint": {
+    "description": "酷安登录提示卡片-说明"
+  },
+  "chatCoolapkLoginAction": "Sign in to Coolapk",
+  "@chatCoolapkLoginAction": {
+    "description": "酷安登录提示卡片-登录按钮"
+  },
+  "coolapkLoginTitle": "Coolapk sign in",
+  "@coolapkLoginTitle": {
+    "description": "酷安登录页-标题"
+  },
+  "coolapkLoginHint": "The token is read automatically once you sign in. If nothing happens, tap the button below.",
+  "@coolapkLoginHint": {
+    "description": "酷安登录页-底部说明"
+  },
+  "coolapkLoginThirdPartyHint": "WeChat and Weibo sign-in hand off to their own apps; come back here after authorising. If nothing opens, use your phone number or password instead.",
+  "@coolapkLoginThirdPartyHint": {
+    "description": "酷安登录页-第三方登录说明"
+  },
+  "coolapkLoginNotDetected": "No valid sign-in detected. Finish signing in and try again.",
+  "@coolapkLoginNotDetected": {
+    "description": "酷安登录页-服务端未认可该会话时的提示"
+  },
+  "coolapkLoginCaptureAction": "I have signed in, read the token",
+  "@coolapkLoginCaptureAction": {
+    "description": "酷安登录页-手动读取令牌按钮"
+  },
+  "coolapkLoginClearCookie": "Clear login cookie",
+  "@coolapkLoginClearCookie": {
+    "description": "酷安登录页-右上角清除 Cookie 按钮与确认弹窗标题"
+  },
+  "coolapkLoginClearCookieConfirm": "You will need to sign in to Coolapk again.",
+  "@coolapkLoginClearCookieConfirm": {
+    "description": "酷安登录页-清除 Cookie 确认说明"
+  },
+  "coolapkLoginCookieCleared": "Login cookie cleared",
+  "@coolapkLoginCookieCleared": {
+    "description": "酷安登录页-清除 Cookie 成功提示"
+  },
+  "coolapkLoginSucceeded": "Signed in to Coolapk",
+  "@coolapkLoginSucceeded": {
+    "description": "酷安登录页-成功提示"
+  },
+  "coolapkCaptchaTitle": "Coolapk captcha",
+  "@coolapkCaptchaTitle": {
+    "description": "酷安人机验证页-标题"
+  },
+  "coolapkCaptchaHint": "Slide to finish the check. The page closes itself once it passes.",
+  "@coolapkCaptchaHint": {
+    "description": "酷安人机验证页-底部说明"
+  },
+  "coolapkCaptchaRetry": "Reload",
+  "@coolapkCaptchaRetry": {
+    "description": "酷安人机验证页-重新加载按钮"
+  },
+  "coolapkCaptchaSucceeded": "Verification passed, send your message again",
+  "@coolapkCaptchaSucceeded": {
+    "description": "酷安人机验证页-验证通过提示"
+  },
+  "coolapkCaptchaFailed": "Verification failed, please retry",
+  "@coolapkCaptchaFailed": {
+    "description": "酷安人机验证页-验证失败提示"
+  },
+  "coolapkCaptchaSaveFailed": "Could not save the verification result, please retry",
+  "@coolapkCaptchaSaveFailed": {
+    "description": "酷安人机验证页-票据落盘失败提示"
+  },
+  "coolapkCaptchaCopyError": "Copy error message",
+  "@coolapkCaptchaCopyError": {
+    "description": "酷安人机验证页-复制错误信息按钮"
+  },
+  "coolapkCaptchaLoading": "Loading the verification widget…",
+  "@coolapkCaptchaLoading": {
+    "description": "酷安人机验证页-组件加载中提示"
+  },
+  "coolapkCaptchaErrorCopied": "Error message copied",
+  "@coolapkCaptchaErrorCopied": {
+    "description": "酷安人机验证页-错误信息复制成功提示"
+  },
+  "coolapkCaptchaDesktopUnsupported": "The captcha has to be cleared on an Android device.",
+  "@coolapkCaptchaDesktopUnsupported": {
+    "description": "酷安人机验证页-桌面端提示"
+  },
+  "coolapkLoginCaptureFailed": "No login token found. Make sure you are signed in and retry.",
+  "@coolapkLoginCaptureFailed": {
+    "description": "酷安登录页-读取失败提示"
+  },
+  "coolapkLoginDesktopUnsupported": "Coolapk sign in currently works on Android only; other platforms cannot capture the session",
+  "@coolapkLoginDesktopUnsupported": {
+    "description": "酷安登录页-桌面端不支持"
+  },
+  "chatToolOpenInBrowser": "Open page in browser",
+  "@chatToolOpenInBrowser": {
+    "description": "工具动作名-open_in_browser"
+  },
+  "chatToolFetchWebPage": "Fetch page source",
+  "@chatToolFetchWebPage": {
+    "description": "工具动作名-fetch_web_page"
+  },
+  "chatBrowserPanelTitle": "Web page",
+  "@chatBrowserPanelTitle": {
+    "description": "对话内网页卡片-取不到域名时的标题"
+  },
+  "chatBrowserOpen": "Open in browser",
+  "@chatBrowserOpen": {
+    "description": "对话内网页卡片-打开按钮"
+  },
+  "chatBrowserOpenInApp": "Open in app",
+  "@chatBrowserOpenInApp": {
+    "description": "对话内网页卡片-用内置浏览器打开"
+  },
+  "chatBrowserBack": "Back",
+  "@chatBrowserBack": {
+    "description": "内置浏览器-后退"
+  },
+  "chatBrowserForward": "Forward",
+  "@chatBrowserForward": {
+    "description": "内置浏览器-前进"
+  },
+  "chatBrowserReload": "Reload",
+  "@chatBrowserReload": {
+    "description": "内置浏览器-刷新"
+  },
+  "chatBrowserHandoffSource": "Hand page to AI",
+  "@chatBrowserHandoffSource": {
+    "description": "内置浏览器-回传当前页面源码"
+  },
+  "chatBrowserHandoffUrl": "Send URL only",
+  "@chatBrowserHandoffUrl": {
+    "description": "内置浏览器-只回传当前 URL"
+  },
+  "chatBrowserHandoffFile": "Pick downloaded file",
+  "@chatBrowserHandoffFile": {
+    "description": "内置浏览器-选择本地已下载的固件文件"
+  },
+  "chatBrowserDesktopUnsupported": "The in-app browser is Android only; use a system browser and then pick the file back",
+  "@chatBrowserDesktopUnsupported": {
+    "description": "内置浏览器-桌面端不支持"
+  },
+  "chatBrowserEmptyUrl": "No URL to open",
+  "@chatBrowserEmptyUrl": {
+    "description": "内置浏览器-缺少起始地址"
+  },
+  "chatBrowserOpenAgain": "Open again",
+  "@chatBrowserOpenAgain": {
+    "description": "对话内网页卡片-已打开过之后的按钮"
+  },
+  "chatBrowserCopyLink": "Copy link",
+  "@chatBrowserCopyLink": {
+    "description": "对话内网页卡片-复制链接按钮"
+  },
+  "chatBrowserLinkCopied": "Link copied",
+  "@chatBrowserLinkCopied": {
+    "description": "对话内网页卡片-复制成功"
+  },
+  "chatBrowserOpenFailed": "Could not open a browser; copy the link instead",
+  "@chatBrowserOpenFailed": {
+    "description": "对话内网页卡片-拉起浏览器失败"
+  },
+  "chatBrowserLoadFailed": "Page failed to load",
+  "@chatBrowserLoadFailed": {
+    "description": "内置浏览器-主文档加载失败"
+  },
+  "chatBrowserLoadTimeout": "Timed out: the site may reject the built-in WebView, or need a sign-in/verification first. Try a system browser",
+  "@chatBrowserLoadTimeout": {
+    "description": "内置浏览器-加载超时提示"
+  },
+  "chatBrowserRetry": "Retry",
+  "@chatBrowserRetry": {
+    "description": "内置浏览器-重新加载按钮"
+  },
+  "chatBrowserLoadingPercent": "Loading {percent}%",
+  "@chatBrowserLoadingPercent": {
+    "description": "内置浏览器-标题栏进度",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "chatAdbPanelTitle": "Wireless debugging",
+  "@chatAdbPanelTitle": {
+    "description": "对话内 ADB 连接组件标题"
+  },
+  "chatAdbPairingPending": "Wireless debugging is open; come back after pairing",
+  "@chatAdbPairingPending": {
+    "description": "对话内 ADB 组件-已发起配对并挂起"
+  },
+  "chatAdbPairingFailed": "Pairing did not finish",
+  "@chatAdbPairingFailed": {
+    "description": "对话内 ADB 组件-配对失败"
+  },
+  "chatThoughtFor": "Thought for {seconds}s",
+  "@chatThoughtFor": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "chatUsageTokens": "{count} tokens",
+  "@chatUsageTokens": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatElapsed": "Took {seconds}s",
+  "@chatElapsed": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "chatActionCopy": "Copy",
+  "chatActionShare": "Share",
+  "chatActionRegenerate": "Regenerate",
+  "chatShareFailed": "Share failed, please try again",
+  "chatPromptTitle": "Prompt library",
+  "chatPromptLoading": "Loading prompts…",
+  "chatPromptEmpty": "No prompts yet. Tap + in the top-right corner to add one",
+  "chatPromptAdd": "New prompt",
+  "chatPromptEdit": "Edit prompt",
+  "chatPromptInsert": "Insert",
+  "chatPromptDelete": "Delete prompt",
+  "chatPromptDeleteConfirm": "Delete \"{title}\"?",
+  "@chatPromptDeleteConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "chatPromptSaved": "Prompt saved",
+  "chatPromptDeleted": "Prompt deleted",
+  "chatPromptName": "Title",
+  "chatPromptNameHint": "e.g. Analyze the device",
+  "chatPromptContent": "Content",
+  "chatPromptContentHint": "Enter the prompt to send to the AI",
+  "chatPromptContentRequired": "Prompt content cannot be empty",
+  "chatAttachTitle": "Add attachment",
+  "chatAttachImage": "Choose images",
+  "chatAttachText": "Choose text files",
+  "chatAttachBinary": "Choose firmware or archive",
+  "chatAttachNoPath": "Cannot resolve the local path of {name}",
+  "@chatAttachNoPath": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatAttachUnsupported": "Unsupported file type",
+  "chatAttachTooLarge": "File is too large: {name}",
+  "@chatAttachTooLarge": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatAttachFailed": "Failed to add attachment",
+  "chatAttachLimit": "Up to {count} attachments per message",
+  "@chatAttachLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatManualTitle": "AI capability manual",
+  "chatManualSubtitle": "Local capabilities and tools the assistant can call in a chat",
+  "chatManualConfirmHint": "Tools that change the device ask for your confirmation first; read-only tools run directly",
+  "chatToolDesc_get_device_info": "Read the model, OS version, kernel, patch level, baseband, ABI and SELinux state",
+  "chatToolDesc_get_root_status": "Check whether the current process already has ROOT privileges",
+  "chatToolDesc_get_adb_status": "Check whether the USB and wireless debugging switches are on",
+  "chatToolDesc_adb_shell_exec": "Run one command on the connected adb shell (uid 2000) and return exit code and output",
+  "chatToolDesc_adb_pairing_request": "Open the wireless debugging pairing panel and walk through adb pairing",
+  "chatToolDesc_stellar_service_status": "Read whether the Stellar privileged service is available and which uid it runs as",
+  "chatToolDesc_stellar_shell_exec": "Run one shell command through the Stellar privileged service and return the exit code with both output streams",
+  "chatToolDesc_web_search": "Search the public web with Bing and return titles, links and snippets",
+  "chatToolDesc_coolapk_search": "Search Coolapk posts, users and topics for real-device and rooting experience",
+  "chatToolDesc_coolapk_login": "Check the Coolapk sign-in state; post bodies and full comments need an account, and the user is prompted to sign in when missing",
+  "chatToolDesc_coolapk_feed_detail": "Read the full body of one Coolapk post; needs an account, and the body often contains the download links directly",
+  "chatToolDesc_coolapk_feed_all_replies": "Read every comment and nested reply of one Coolapk post; needs an account, and covers posts whose hot-comment list is empty",
+  "chatToolDesc_coolapk_offer_download": "Hand the user download links found in a post or its comments, and render a card with a jump to the original post",
+  "chatToolDesc_fetch_web_page": "Download the raw source of a page together with its status code and content type",
+  "chatToolDesc_open_in_browser": "Open a page in the in-app browser and hand back the URL or page source",
+  "chatToolDesc_escalation_get_device_identity": "Read the device and kernel identity required for escalation",
+  "chatToolDesc_escalation_list_payloads": "List the built-in escalation payloads",
+  "chatToolDesc_escalation_resolve_payload": "Match an escalation payload for this model and kernel",
+  "chatToolDesc_escalation_list_root_managers": "List the ROOT managers available on this device",
+  "chatToolDesc_escalation_get_selected_root_manager": "Read the currently selected ROOT manager",
+  "chatToolDesc_escalation_run_payload": "Run the given escalation payload",
+  "chatToolDesc_escalation_run_payload_by_id": "Run an escalation payload by its id",
+  "chatToolDesc_escalation_handoff_root": "Hand the acquired root over to the chosen manager",
+  "chatToolDesc_escalation_select_root_manager": "Choose the ROOT manager used for the next handoff",
+  "chatToolDesc_ghost_key_preflight": "GhostKey preflight: ADB, kernel, profile and native library readiness",
+  "chatToolDesc_ghost_key_get_run_defaults": "Read the GhostKey run defaults",
+  "chatToolDesc_ghost_key_save_run_defaults": "Save the GhostKey run defaults",
+  "chatToolDesc_ghost_key_start": "Start one GhostKey temporary root run",
+  "chatToolDesc_ghost_key_status": "Query the current GhostKey run status",
+  "chatToolDesc_ghost_key_cancel": "Abort the running GhostKey flow",
+  "chatToolDesc_ghost_lock_preflight": "GhostLock preflight: ADB, uid, seccomp, kernel and profile matching",
+  "chatToolDesc_ghost_lock_start": "Start one GhostLock run and return a session id",
+  "chatToolDesc_ghost_lock_status": "Read the latest snapshot of a GhostLock run session",
+  "chatToolDesc_ghost_lock_cancel": "Stop reading the current GhostLock run without killing device processes",
+  "chatToolDesc_ghost_lock_list_imported_profiles": "List the imported GhostLock profiles",
+  "chatToolDesc_ghost_lock_list_builtin_releases": "List the built-in GhostLock releases",
+  "chatToolDesc_ghost_lock_read_imported_profile": "Read the details of one imported profile",
+  "chatToolDesc_ghost_lock_get_probe_progress": "Query the profile parsing progress",
+  "chatToolDesc_ghost_lock_list_extracted_images": "List the partitions extracted from an image package",
+  "chatToolDesc_ghost_lock_get_profile_config": "Read every field of the current profile",
+  "chatToolDesc_ghost_lock_get_active_source": "Read the currently effective profile source",
+  "chatToolDesc_ghost_lock_probe_profile": "Parse a kernel image and build a profile",
+  "chatToolDesc_ghost_lock_save_profile": "Save the current profile",
+  "chatToolDesc_ghost_lock_import_profile_text": "Import profile text as a new profile",
+  "chatToolDesc_ghost_lock_rename_imported_profile": "Rename an imported profile",
+  "chatToolDesc_ghost_lock_remove_imported_profile": "Delete an imported profile",
+  "chatToolDesc_ghost_lock_export_imported_profile": "Export an imported profile as text",
+  "chatToolDesc_ghost_lock_convert_imported_profile": "Convert the format of a profile",
+  "chatToolDesc_ghost_lock_export_local_file": "Export a profile to a local file",
+  "chatToolDesc_ghost_lock_update_general_fields": "Edit the general fields of a profile",
+  "chatToolDesc_ghost_lock_update_advanced_fields": "Edit the advanced fields of a profile",
+  "chatToolDesc_ghost_lock_update_route": "Edit the route data of a profile",
+  "chatToolDesc_ghost_lock_update_fallback": "Edit the fallback entries of a profile",
+  "chatToolDesc_ghost_lock_reset_profile": "Reset the profile to its defaults",
+  "chatToolDesc_ghost_lock_select_source": "Choose the effective profile source",
+  "chatToolDesc_ghost_lock_render_profile": "Render a preview of the profile",
+  "chatToolDesc_ghost_lock_export_profile": "Export the current profile",
+  "chatToolDesc_ghost_lock_save_modified_profile": "Save the modified profile",
+  "chatToolDesc_ghost_lock_overwrite_profile": "Overwrite the existing profile",
+  "chatToolDesc_ghost_lock_begin_edit_session": "Begin a profile editing session",
+  "chatToolDesc_ghost_lock_reload_edit_session": "Reload the editing session",
+  "chatToolDesc_ghost_lock_get_edit_session": "Read the current draft of the editing session",
+  "chatToolDesc_ghost_lock_commit_edit_session": "Commit the changes in the editing session",
+  "chatToolDesc_ghost_lock_save_edit_session_in_place": "Save the editing session in place",
+  "chatToolDesc_ghost_lock_save_edit_session_as_new": "Save the editing session as a new profile",
+  "chatToolDesc_ghost_lock_export_edit_session": "Export the editing session content",
+  "chatToolDesc_ghost_lock_end_edit_session": "End the editing session",
+  "chatToolDesc_dirty_frag_is_armed": "Check whether DirtyFrag was already injected in this boot",
+  "chatToolDesc_dirty_frag_get_run_defaults": "Read the DirtyFrag run defaults",
+  "chatToolDesc_dirty_frag_get_expert_mode": "Check whether DirtyFrag expert mode is on",
+  "chatToolDesc_dirty_frag_get_boot_autostart": "Check whether DirtyFrag boot autostart is on",
+  "chatToolDesc_dirty_frag_get_vr_progress": "Query the VR offset derivation progress",
+  "chatToolDesc_dirty_frag_save_run_defaults": "Save the DirtyFrag run defaults",
+  "chatToolDesc_dirty_frag_set_expert_mode": "Toggle DirtyFrag expert mode",
+  "chatToolDesc_dirty_frag_set_boot_autostart": "Toggle DirtyFrag boot autostart",
+  "chatToolDesc_dirty_frag_start": "Start a DirtyFrag escalation",
+  "chatToolDesc_dirty_frag_status": "Query the current DirtyFrag status",
+  "chatToolDesc_dirty_frag_cancel": "Abort the DirtyFrag run",
+  "chatToolDesc_dirty_frag_derive_vr_offset": "Derive the VR offset from an image or OTA package",
+  "chatToolDesc_kernel_profile_list_imported": "List the imported kernel profiles",
+  "chatToolDesc_kernel_profile_list_builtin": "List the built-in kernel profiles",
+  "chatToolDesc_kernel_profile_read_content": "Read the full content of a kernel profile",
+  "chatToolDesc_kernel_profile_read_editor": "Read the current content of the kernel profile editor",
+  "chatToolDesc_kernel_profile_get_active_selection": "Read the currently effective kernel profile",
+  "chatToolDesc_kernel_profile_import_start": "Start importing and parsing a kernel image",
+  "chatToolDesc_kernel_profile_import_status": "Query the kernel import progress",
+  "chatToolDesc_kernel_profile_import_cancel": "Cancel the kernel import",
+  "chatToolDesc_kernel_profile_remove": "Delete a kernel profile",
+  "chatToolDesc_kernel_profile_save_editor": "Save the editor content",
+  "chatToolDesc_kernel_profile_save_editor_as": "Save the editor content as a new profile",
+  "chatToolDesc_kernel_profile_render_editor": "Render a preview of the editor content",
+  "chatToolDesc_kernel_profile_select_user_profile": "Select the effective user profile",
+  "chatToolDesc_kernel_profile_select_builtin_release": "Select the effective built-in release",
+  "chatToolDesc_ota_list_catalog": "List the built-in OTA packages for a vendor",
+  "chatToolDesc_run_log_list_runs": "List historical run logs, newest first",
+  "chatToolDesc_run_log_read_body": "Read the body of one run log",
+  "chatToolDesc_run_log_export_all": "Export every run log",
+  "chatToolDesc_run_log_diagnose": "Diagnose a failed run log and report the cause",
+  "chatToolDesc_run_log_delete": "Delete one run log",
+  "chatToolDesc_run_log_clear_all": "Clear every run log except the one being written",
+  "chatToolDesc_local_file_inspect": "Inspect an attachment inside the app process: size and header format, detecting payload, boot or zip containers",
+  "chatManualGroupDevice": "Device & environment",
+  "chatManualGroupDeviceDesc": "Read the model, OS version, kernel, ROOT state and ADB switches",
+  "chatManualGroupAdb": "ADB debugging",
+  "chatManualGroupAdbDesc": "Run adb shell commands and start wireless debugging pairing",
+  "chatManualGroupStellar": "Stellar service",
+  "chatManualGroupStellarDesc": "Read whether the Stellar privileged service is available and which identity it runs as",
+  "chatManualGroupWeb": "Network & browsing",
+  "chatManualGroupWebDesc": "Search the web, fetch page source, open pages in the in-app browser",
+  "chatManualGroupEscalation": "Manual escalation",
+  "chatManualGroupEscalationDesc": "Match a kernel payload, escalate, and hand root off to a manager",
+  "chatManualGroupGhostKey": "GhostKey escalation",
+  "chatManualGroupGhostKeyDesc": "Preflight and run the GhostKey temporary root flow",
+  "chatManualGroupGhostLock": "GhostLock escalation",
+  "chatManualGroupGhostLockDesc": "Preflight and run the GhostLock escalation flow",
+  "chatManualGroupGhostLockProfile": "GhostLock profiles",
+  "chatManualGroupGhostLockProfileDesc": "Read, edit, parse, import and export GhostLock profiles",
+  "chatManualGroupDirtyFrag": "DirtyFrag escalation",
+  "chatManualGroupDirtyFragDesc": "Kernel exploit, VR disarm and offset derivation",
+  "chatManualGroupKernel": "Kernel profiles",
+  "chatManualGroupKernelDesc": "Import and parse kernel images, manage profiles and pick the active one",
+  "chatManualGroupOta": "OTA catalog",
+  "chatManualGroupOtaDesc": "Look up historical OTA entries as kernel image sources",
+  "chatManualGroupRunLog": "Run logs",
+  "chatManualGroupRunLogDesc": "Read, diagnose, export and clear escalation run logs",
+  "aiQuickPanelTitle": "AI Assistant",
+  "aiQuickChatTitle": "AI Chat",
+  "aiQuickChatDesc": "Read the device environment and answer your questions",
+  "aiQuickEscalationTitle": "Manual root",
+  "aiQuickEscalationDesc": "Match a local kernel payload and gain ROOT manually",
+  "escalationTitle": "Manual root",
+  "escalationTerminalTitle": "Terminal",
+  "escalationTerminalEntry": "Open terminal",
+  "escalationToolSection": "Root methods",
+  "escalationKernelSection": "Kernel config",
+  "escalationTerminalClosed": "The shell session has ended — typing again reconnects automatically",
+  "escalationShellConnected": "shell connected (uid={uid})",
+  "escalationShellDisconnected": "Not connected — pair wireless debugging on the home screen first",
+  "escalationInvokeFailed": "Invocation failed",
+  "escalationTimedOutTag": " (timed out)",
+  "escalationExploitStarted": "Starting root…",
+  "escalationHandoffSection": "Hand off root",
+  "escalationHandoffCurrent": "Hand off to current manager",
+  "escalationHandoffRunning": "Handing off to {manager}…",
+  "escalationHandoffManagerMissing": "{manager} is not installed on this device: no ksud found for package {package}. Install {manager} first, then retry.",
+  "escalationHandoffNoSu": "No su on this device. Escalate first to get temporary root, then hand off.",
+  "escalationHandoffFailed": "Handoff failed (exit code {code})",
+  "escalationHandoffFailedNoCode": "Handoff failed: the command never ran",
+  "escalationHandoffReadManagerFailed": "Handoff failed: could not read the selected root manager",
+  "escalationHandoffNoManager": "No root manager available to hand off to: install a manager that ships ksud, select it from the pill in the top-right corner, then retry.",
+  "escalationMenuTitle": "More actions",
+  "escalationPayloadRootTitle": "Payload root",
+  "escalationPayloadAutoMatch": "Auto-match this device",
+  "escalationPayloadAutoMatchDesc": "Pick the best entry for model and kernel",
+  "escalationPayloadImport": "Import custom payload",
+  "escalationPayloadImportTitle": "Import custom payload",
+  "escalationPayloadImportPickFile": "Choose payload file",
+  "escalationPayloadImportName": "Display name",
+  "escalationPayloadImportNameHint": "Leave empty to use the file name",
+  "escalationPayloadImportMode": "Execution mode",
+  "escalationPayloadImportModeHelper": "Helper load",
+  "escalationPayloadImportModeStandalone": "Run directly",
+  "escalationPayloadImportModeHelperDesc": "For .so payloads, loaded by the built-in helper",
+  "escalationPayloadImportModeStandaloneDesc": "For executables with their own entry point, run with arguments",
+  "escalationPayloadImportArguments": "Arguments",
+  "escalationPayloadImportArgumentsHint": "Optional",
+  "escalationPayloadImportConfirm": "Import",
+  "escalationPayloadImportNeedFile": "Choose a payload file first",
+  "escalationPayloadImportFileMissing": "The local file does not exist",
+  "escalationPayloadImportFileEmpty": "The file is empty",
+  "escalationPayloadImportPushFailed": "Failed to push to the device",
+  "escalationPayloadDelete": "Delete",
+  "escalationPayloadDeleteConfirmTitle": "Delete custom payload?",
+  "escalationPayloadDeleteConfirmBody": "The file for \"{name}\" will be removed from the device and this entry will be dropped from the list.",
+  "escalationPayloadDeleteFailed": "Delete failed",
+  "escalationPayloadCatalogCount": "{count} entries",
+  "escalationPayloadCatalogEmpty": "The catalog has no payload entries",
+  "escalationPayloadCatalogSearch": "Search model, vendor or file name",
+  "escalationPayloadCatalogNoMatch": "No payload matches",
+  "escalationPayloadKernelUnknown": "Kernel unknown",
+  "escalationPayloadKernelAgnostic": "Any kernel",
+  "escalationPayloadManualStarted": "Escalating with {name}…",
+  "escalationPayloadConfirmTitle": "Escalate with this payload?",
+  "escalationPayloadConfirmModel": "Model",
+  "escalationPayloadConfirmVendor": "Vendor",
+  "escalationPayloadConfirmKernel": "Kernel",
+  "escalationPayloadConfirmLibrary": "File",
+  "escalationPayloadConfirmBody": "This payload will actually run on the device and may cause instability or a reboot. Make sure the model and kernel version match before continuing.",
+  "escalationPayloadConfirmAction": "Start",
+  "escalationPayloadNoCandidate": "No payload in the catalog matches this device",
+  "escalationPayloadLibraryDirUnavailable": "Native library directory unavailable: the .so was not extracted to nativeLibraryDir",
+  "escalationPayloadHelperMissing": "Helper binary missing or not executable",
+  "escalationPayloadFileMissing": "Payload file missing",
+  "escalationPayloadArgumentsUnresolved": "Payload arguments cannot be resolved on this device",
+  "escalationMenuClear": "Clear screen",
+  "escalationDirtyFragTitle": "DirtyFrag root",
+  "escalationDirtyFragFieldManager": "Manager",
+  "escalationDirtyFragFieldKernel": "Kernel",
+  "escalationDirtyFragFieldVrDisarm": "VR disarm",
+  "escalationDirtyFragFieldVrAuto": "Auto resolve",
+  "escalationDirtyFragFieldSoftReboot": "Soft reboot",
+  "escalationDirtyFragToggleOn": "on",
+  "escalationDirtyFragToggleOff": "off",
+  "escalationDirtyFragConfirmAction": "Start",
+  "escalationDirtyFragConfirmBody": "SELinux is put permissive during the run and the system may be unstable for a short while. A reboot restores it.",
+  "escalationDirtyFragVrDisarmTitle": "VR disarm",
+  "escalationDirtyFragVrDisarmDesc": "vivo devices only; removes the kernel VR protection",
+  "escalationDirtyFragVrAutoTitle": "Resolve offset automatically",
+  "escalationDirtyFragVrAutoDesc": "Derives the offset from kernel BTF; available only with VR disarm on",
+  "escalationDirtyFragSoftRebootTitle": "Soft reboot on success",
+  "escalationDirtyFragSoftRebootDesc": "Reboots once on success so modules load; with boot autorun on, a failed reboot can leave no root at boot",
+  "escalationDirtyFragVrOffsetLabel": "Manual offset",
+  "escalationDirtyFragVrOffsetHint": "Range 1-256; an invalid value aborts before handoff",
+  "escalationDirtyFragAlreadyArmed": "Already injected in this boot; reboot before running again",
+  "escalationDirtyFragKernelUnsupported": "Kernel {kernel} is not supported",
+  "escalationDirtyFragKernelUnsupportedShort": "(unsupported)",
+  "escalationDirtyFragKernelUnknown": "unknown",
+  "escalationDirtyFragNoManager": "Pick a manager that ships ksud from the capsule at the top right first",
+  "escalationDirtyFragRunning": "Running DirtyFrag against {manager}…",
+  "escalationDirtyFragSucceeded": "Kernel module loaded; root handed off to {manager}",
+  "escalationDirtyFragNotVulnerable": "This kernel does not have the flaw",
+  "escalationDirtyFragPatchFailed": "Patching failed; see the output above",
+  "escalationDirtyFragVrFailed": "VR disarm failed; aborted before handoff",
+  "escalationDirtyFragBootstrapFailed": "Kernel module loaded, but the bootstrap or ksud stage failed",
+  "escalationDirtyFragTimedOut": "Timed out waiting for the final marker; see the output above",
+  "escalationDirtyFragNotStarted": "Rejected by the native side: {reason}",
+  "escalationDirtyFragVrOffsetResolved": "VR offset resolved: {offset}",
+  "escalationDirtyFragVrExtractAction": "Extract from image/OTA",
+  "escalationDirtyFragVrExtractProgress": "{phase} {percent}%",
+  "escalationDirtyFragVrExtractPhaseDownload": "Download",
+  "escalationDirtyFragVrExtractPhaseUnpack": "Unpack",
+  "escalationDirtyFragVrExtractEmpty": "Fill in a local image path or an OTA link above first",
+  "escalationDirtyFragVrExtractFailed": "Extract failed: {error}",
+  "escalationGhostKeyTitle": "GhostKey Escalation",
+  "escalationGhostKeyRunning": "Starting GhostKey escalation{manager}",
+  "escalationGhostKeyNoAdb": "adb is not connected",
+  "escalationGhostKeySucceeded": "GhostKey completed, temporary root ready{manager}",
+  "escalationGhostKeyDegraded": "GhostKey completed with low page-offset confidence",
+  "escalationGhostKeyCalibFailed": "KASLR slide calibration failed",
+  "escalationGhostKeyPageOffsetFailed": "Linear-map page-offset calibration failed",
+  "escalationGhostKeyInjectFailed": "Injection failed: rootd not ready",
+  "escalationGhostKeyVerifyFailed": "Temporary root channel verification failed",
+  "escalationGhostKeyKsuFailed": "Temporary root ready, handoff to the manager failed",
+  "escalationGhostKeyTimedOut": "GhostKey timed out",
+  "escalationGhostKeyNotStarted": "GhostKey not started: {reason}",
+  "escalationGhostKeyReasonAlreadyRunning": "A run is already in progress",
+  "escalationGhostKeyReasonNoAdb": "Command channel is not connected",
+  "escalationGhostKeyReasonNotShell": "Shell uid is not 2000",
+  "escalationGhostKeyReasonSeccomp": "Shell is filtered by seccomp",
+  "escalationGhostKeyReasonMissingBinary": "Payload file is missing",
+  "escalationGhostKeyReasonNoProfile": "No profile for the current kernel version",
+  "escalationGhostKeyReasonBadRequest": "Invalid request",
+  "escalationReasonWithCode": "{label} ({code})",
+  "escalationDirtyFragReasonAlreadyArmed": "Already armed",
+  "escalationDirtyFragReasonBusy": "Another run is in progress",
+  "escalationDirtyFragReasonNoIpSec": "IpSec service unavailable",
+  "escalationDirtyFragReasonMissingBinary": "Manager or payload file missing",
+  "escalationDirtyFragReasonStagingFailed": "Staging or start failed",
+  "escalationDirtyFragReasonBadRequest": "Invalid request",
+  "escalationGhostKeyFailed": "GhostKey failed",
+  "escalationGhostKeyConfirmTitle": "Confirm GhostKey Escalation",
+  "escalationGhostKeyConfirmRisk": "This calibrates kernel mappings and injects rootd; the device may be briefly unavailable.",
+  "escalationGhostKeyConfirmRun": "Start escalation",
+  "escalationGhostKeyFieldManager": "Manager",
+  "escalationGhostKeyFieldRelease": "Kernel release",
+  "escalationGhostKeyFieldShellUid": "shell uid",
+  "escalationGhostKeyFieldSeccomp": "seccomp",
+  "escalationGhostKeyFieldProfile": "Profile matched",
+  "escalationGhostKeyFieldFallback": "Accept fallback offset",
+  "escalationGhostKeyValueUnknown": "Unknown",
+  "escalationGhostKeyValueNone": "Not selected",
+  "escalationGhostKeyValueYes": "Yes",
+  "escalationGhostKeyValueNo": "No",
+  "escalationGhostKeyToggleOn": "On",
+  "escalationGhostKeyToggleOff": "Off",
+  "escalationGhostKeyProgressTitle": "Progress",
+  "escalationGhostKeyDurationSeconds": "{seconds} s",
+  "escalationGhostKeyStageCalibAName": "KASLR slide calibration",
+  "escalationGhostKeyStageCalibBName": "Linear-map calibration",
+  "escalationGhostKeyStageInjectName": "Inject rootd",
+  "escalationGhostKeyStageVerifyName": "Verify temporary root",
+  "escalationGhostKeyStageKsuName": "Hand off to manager",
+  "escalationGhostKeyStageCalibAHint": "Locating kernel base",
+  "escalationGhostKeyStageCalibBHint": "Calibrating linear map",
+  "escalationGhostKeyStageInjectHint": "Injecting rootd",
+  "escalationGhostKeyStageVerifyHint": "Verifying root channel",
+  "escalationGhostKeyStageKsuHint": "Handing off to the manager",
+  "escalationGhostLockTitle": "GhostLock root",
+  "escalationGhostLockFieldManager": "Manager",
+  "escalationGhostLockFieldRelease": "Kernel",
+  "escalationGhostLockFieldProfile": "Kernel table",
+  "escalationGhostLockFieldRoute": "Route",
+  "escalationGhostLockFieldSeccomp": "Seccomp",
+  "escalationGhostLockFieldKsud": "ksud",
+  "escalationGhostLockValueYes": "yes",
+  "escalationGhostLockValueNo": "no",
+  "escalationGhostLockValueNone": "none",
+  "escalationGhostLockValueUnknown": "unknown",
+  "escalationGhostLockSafeModeTitle": "Safe mode",
+  "escalationGhostLockSafeModeDesc": "Marks modules under /data/adb/modules as disabled before the run",
+  "escalationGhostLockConfirmRun": "Start",
+  "escalationGhostLockConfirmRisk": "SELinux is put permissive during the run and may stay that way if it fails. A reboot restores it.",
+  "escalationGhostLockNoAdb": "Wireless debugging is not connected; pair it in settings first",
+  "escalationGhostLockMissingBinary": "libghostlock.so is missing from the installed build; reinstall the app",
+  "escalationGhostLockNoProfile": "No kernel table entry for {release}, and no approximate match is attempted",
+  "escalationGhostLockProfileInvalid": "Kernel table could not be decoded: {reason}",
+  "escalationGhostLockProfileMismatch": "The selected kernel table declares {profile} but this device reports {device}; it will not be applied",
+  "@escalationGhostLockProfileMismatch": {
+    "description": "Selected profile release differs from the device kernel release",
+    "placeholders": {
+      "profile": {
+        "type": "String"
+      },
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "escalationGhostLockProfileMissing": "The selected document {name} no longer exists; it may have been removed or renamed",
+  "@escalationGhostLockProfileMissing": {
+    "description": "The active source points to a document that is gone",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "escalationGhostLockSeccompFiltered": "This shell is seccomp-filtered and the chain cannot clear it",
+  "escalationGhostLockRunning": "Running GhostLock{manager}…",
+  "escalationGhostLockSucceeded": "Kernel module loaded; handed over to{manager}",
+  "escalationGhostLockAlreadyRooted": "The kernel module already owns this boot; the exploit was skipped",
+  "escalationGhostLockTempRootOnly": "Temporary root obtained, but the kernel module is not loaded yet",
+  "escalationGhostLockSeccompBlocked": "The rooted child still runs under a seccomp filter, so the kernel module cannot load",
+  "escalationGhostLockKsuFailed": "Kernel module load failed; see the ksud output above",
+  "escalationGhostLockW1Failed": "Disabling SELinux failed; see the output above",
+  "escalationGhostLockW2Failed": "The credential stage failed; see the output above",
+  "escalationGhostLockW3Failed": "Clearing seccomp failed; see the output above",
+  "escalationGhostLockReleaseMismatch": "The kernel table does not match the device kernel; native exited",
+  "escalationGhostLockDirtyRace": "The race ended dirty and native stopped itself",
+  "escalationGhostLockTimedOut": "Timed out waiting for the final signal; reading stopped, the device side may still be running",
+  "escalationGhostLockNotStarted": "Rejected by the native side; reason code: {reason}",
+  "escalationGhostLockFailed": "No recognisable final marker; see the output above",
+  "escalationGhostLockFailureCode": "Native diagnostic: {code}",
+  "escalationGhostLockFailureDeviceDisconnected": "Lost the device connection (it probably rebooted); tracking stopped, retry after it comes back",
+  "escalationGhostLockFailureLaunch": "The native process could not be started; see the shell output above",
+  "escalationGhostLockFailureProfileWrite": "Could not write the kernel table to the device temp directory; check that wireless debugging is still up",
+  "escalationGhostLockFailureNotStarted": "The native process produced no output; tracking stopped",
+  "escalationGhostLockStop": "Stop reading",
+  "escalationGhostLockProfileEdit": "Edit kernel table",
+  "escalationGhostLockProfileTabGeneral": "General",
+  "escalationGhostLockProfileTabRoute": "Route",
+  "escalationGhostLockProfileTabAdvanced": "Advanced",
+  "escalationGhostLockProfileNotProvided": "not provided",
+  "escalationGhostLockProfileInvalidField": "This value violates the offset rules",
+  "escalationGhostLockProfileOverridden": "modified",
+  "escalationGhostLockProfileWriteBack": "Save",
+  "@escalationGhostLockProfileWriteBack": {
+    "description": "Save this session to its target"
+  },
+  "escalationGhostLockProfileWrittenBack": "Written to current file",
+  "@escalationGhostLockProfileWrittenBack": {
+    "description": "Shown after a successful write-back"
+  },
+  "escalationGhostLockProfileWriteFailed": "Write failed",
+  "@escalationGhostLockProfileWriteFailed": {
+    "description": "Shown when an export or write-back fails"
+  },
+  "escalationGhostLockProfileRejected": "This value would make the profile unparsable; reverted",
+  "@escalationGhostLockProfileRejected": {
+    "description": "Shown when native rejects the override"
+  },
+  "escalationGhostLockProfileSaved": "Saved",
+  "@escalationGhostLockProfileSaved": {
+    "description": "Shown after the edit session is saved"
+  },
+  "escalationGhostLockProfileSavedAsNew": "Saved as {name}",
+  "@escalationGhostLockProfileSavedAsNew": {
+    "description": "Name of the document created when saving a builtin session",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "escalationGhostLockProfileExport": "Export to file",
+  "escalationGhostLockProfileSaveAs": "Save as my profile",
+  "escalationGhostLockProfileRouteAuto": "As declared by the profile",
+  "escalationGhostLockProfileRouteLabel": "Route",
+  "escalationGhostLockProfileRouteCurrent": "In effect",
+  "escalationGhostLockProfileFallbackLabel": "Fallback",
+  "escalationGhostLockProfileFallbackNone": "No fallback",
+  "escalationGhostLockProfileFallbackDeclared": "Follow the profile declaration",
+  "@escalationGhostLockProfileFallbackDeclared": {
+    "description": "Remove the fallback override and use the profile's own value"
+  },
+  "escalationGhostLockProfileNoProfile": "No editable profile for this kernel",
+  "escalationGhostLockProfileNoWritableDoc": "Nothing to write back to. Use \"Save as my config\" to create one first",
+  "escalationGhostLockProfileSourceLabel": "Active source",
+  "escalationGhostLockProfileSourceDevice": "Device built-in table",
+  "escalationGhostLockProfileSourceBuiltin": "Built-in table",
+  "escalationGhostLockProfileSourceUser": "My profile",
+  "escalationGhostLockProfileOverriddenCount": "{count} edited",
+  "@escalationGhostLockProfileOverriddenCount": {
+    "description": "Number of local overrides shown in the status bar",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "escalationGhostLockProfileTabGeneralHint": "Execution tuning. Leaving the field applies it right away; no separate save needed.",
+  "escalationGhostLockProfileTabRouteHint": "Pick the injection path. Selecting applies instantly; the advanced fields change with the route.",
+  "escalationGhostLockProfileRouteGeometryHint": "A route's geometry values (waiter_shift, compact_waiter, waiter_off, ...) are only written when the profile was generated for that route. Switching to a route the profile never produced leaves those fields empty, so the runtime may lack its parameters. To change routes, re-parse the image and pick the route there.",
+  "escalationGhostLockProfileTabAdvancedHint": "Struct and offset fields. Edits apply immediately; empty fields are not yet provided.",
+  "escalationGhostLockProfileApplied": "Applied",
+  "escalationGhostLockProfileWriteBackHint": "Live overrides to local; documents overwritten in place",
+  "escalationGhostLockProfileWriteBackDisabled": "Built-in profiles are read-only; use Save as",
+  "escalationGhostLockProfileSaveAsHint": "Create a new user profile, original untouched",
+  "escalationGhostLockProfileExportHint": "Export the conf to a system file",
+  "escalationGhostLockProfileSelectSearch": "Filter by release",
+  "escalationGhostLockProfileSelectTemplates": "Reference templates",
+  "@escalationGhostLockProfileSelectTemplates": {
+    "description": "Section title for -template files in the built-in list"
+  },
+  "escalationGhostLockImportTitle": "Import kernel table",
+  "escalationGhostLockImportFailed": "Extract failed: {reason}",
+  "escalationGhostLockImportOverwrite": "An entry for the same kernel exists. Overwrite?",
+  "escalationGhostLockImportOverwriteAction": "Overwrite",
+  "escalationGhostLockImportDone": "Kernel table for {release} generated",
+  "escalationGhostLockImportedEmpty": "No kernel table imported yet",
+  "escalationGhostLockImportedRemove": "Delete",
+  "escalationGhostLockImportedParseError": "File cannot be parsed",
+  "escalationGhostLockImportedRename": "Rename",
+  "@escalationGhostLockImportedRename": {
+    "description": "Rename an imported profile"
+  },
+  "escalationGhostLockImportedRenameHint": "New file name",
+  "@escalationGhostLockImportedRenameHint": {
+    "description": "Hint of the rename input"
+  },
+  "escalationGhostLockImportedExport": "Export",
+  "@escalationGhostLockImportedExport": {
+    "description": "Export an imported profile"
+  },
+  "escalationGhostLockImportedEdit": "Edit",
+  "@escalationGhostLockImportedEdit": {
+    "description": "Open the profile editor for this kernel table"
+  },
+  "escalationGhostLockImportedExported": "Exported",
+  "@escalationGhostLockImportedExported": {
+    "description": "Shown after a successful export"
+  },
+  "escalationGhostLockMoreActions": "More actions",
+  "@escalationGhostLockMoreActions": {
+    "description": "More actions menu on an imported profile row"
+  },
+  "escalationGhostLockImportText": "Import config (conf / hocon / json / txt, multi-select)",
+  "@escalationGhostLockImportText": {
+    "description": "Import an existing HOCON / JSON kernel table directly; include dependencies can be picked together"
+  },
+  "escalationGhostLockImportUnsupported": "Nothing to import: only conf / hocon / json / txt UTF-8 text is accepted",
+  "@escalationGhostLockImportUnsupported": {
+    "description": "Every picked file was rejected by the type or encoding check"
+  },
+  "settingsGhostKeySection": "GhostKey",
+  "settingsGhostKeyAcceptFallbackTitle": "Accept fallback offset",
+  "settingsGhostKeyAcceptFallbackDesc": "Continue injection when page-offset confidence is low",
+  "settingsBootAutostartSection": "Root",
+  "settingsExpertModeTitle": "Expert mode",
+  "settingsExpertModeDesc": "Unlocks autorun and the run settings below",
+  "settingsBootAutostartTitle": "Run DirtyFrag on boot",
+  "settingsBootAutostartTitleLocked": "Run DirtyFrag on boot (enable expert mode first)",
+  "settingsBootAutostartDesc": "Runs once at boot; turns itself off on failure",
+  "settingsBootAutostartConfirmTitle": "Enable boot autorun?",
+  "settingsBootAutostartConfirmBody": "A failed run at boot can put the device in a reboot loop, leaving recovery or a reflash as the only way out. Confirm only if you understand this.",
+  "settingsBootAutostartConfirmAction": "I understand, enable",
+  "escalationCopy": "Copy selection",
+  "escalationCopied": "Selection copied",
+  "escalationCopyEmpty": "Nothing selected — long-press the terminal to select text first",
+  "escalationOutputTruncated": "Too much output — the earliest {bytes} bytes were dropped (only the newest part is kept)",
+  "escalationExecStartFailed": "Command could not start: {reason}",
+  "escalationExecReasonEmpty": "empty command",
+  "escalationExecReasonNotReady": "shell channel not connected",
+  "escalationExecReasonStreamFailed": "stream rejected or connection dropped",
+  "languageTitle": "Language",
+  "errorTitle": "Page Not Found",
+  "errorNotFound": "No page found for: {location}",
+  "errorBuildFailed": "Failed to build route",
+  "backToHome": "Back to Home",
+  "commonLoadFailed": "Failed to load, please try again",
+  "@commonLoadFailed": {
+    "description": "Generic load failure message"
+  },
+  "commonRetry": "Retry",
+  "@commonRetry": {
+    "description": "Generic retry button"
+  },
+  "shellPairingStart": "Pair over wireless debugging",
+  "shellPairingNotice": "If the notification cannot accept the code, open Settings → General → Pairing code entry and switch to \"Small window\"",
+  "shellPairingWaitingCode": "Waiting for the pairing code…",
+  "shellPairingPairing": "Pairing…",
+  "shellPairingConnecting": "Code received, connecting…",
+  "shellPairingCancel": "Cancel",
+  "shellPairingRetry": "Retry",
+  "settingsShellPairingModeTitle": "Pairing code entry",
+  "settingsShellPairingModeDesc": "Choose small-window entry when the notification box does not open (e.g. on Xiaomi), then type the code in the card",
+  "shellPairingModeNotification": "Notification",
+  "shellPairingModeCard": "Small window",
+  "shellPairingCodeHint": "Six-digit code",
+  "shellPairingCodeSubmit": "Pair",
+  "shellPairingCardHint": "Tap \"Pair device with pairing code\" in Settings first, then type the six digits here. Use split screen or a floating window: leaving the app invalidates the code",
+  "shellPairingOpenDebugSettings": "Open wireless debugging settings",
+  "shellConnected": "Shell connected",
+  "shellConnectedUid": "Shell connected (uid={uid})",
+  "shellDisconnected": "Shell not connected",
+  "shellCopy": "Copy",
+  "shellCopied": "Copied to clipboard",
+  "shellReasonHostAuthFailed": "Pairing authentication failed, please retry",
+  "shellReasonAuthRevoked": "Authorization revoked; pair again",
+  "shellReasonHostDisconnected": "Connection lost",
+  "shellReasonEndpointNotFound": "Pairing service not found. Open \"Pair device with pairing code\" in Settings first, then enter the code again",
+  "shellReasonPairingTimeout": "Pairing timed out, please retry",
+  "shellReasonDeviceRebooted": "Device rebooted, connection dropped",
+  "shellReasonCancelled": "Pairing cancelled",
+  "shellReasonHostPairingFailed": "Pairing failed, please retry",
+  "settingsCommandChannelTitle": "Authorization method",
+  "settingsCommandChannelDesc": "Command channel: the link AI tools use to run commands. Switch it here.",
+  "commandChannelAdb": "Wireless ADB",
+  "commandChannelStellar": "Stellar",
+  "commandChannelShizuku": "Shizuku",
+  "shizukuCardTitle": "Shizuku authorization",
+  "shizukuStatusReady": "Authorized (uid {uid})",
+  "shizukuStatusNotGranted": "Not authorized",
+  "shizukuStatusServiceNotRunning": "Shizuku service not running",
+  "shizukuStatusDetecting": "Detecting Shizuku…",
+  "shizukuGrantAction": "Grant Shizuku",
+  "shizukuGrantHint": "Allow this app in Shizuku, and you will no longer need a wireless debugging pairing code.",
+  "shizukuNotInstalled": "Shizuku was not detected. Install and start it first.",
+  "shizukuOpenApp": "Open Shizuku",
+  "shizukuAuthorizedHint": "Shizuku is authorized. You can start the built-in privileged service.",
+  "stellarCardTitle": "Stellar",
+  "stellarStatusReady": "Service ready (uid {uid})",
+  "stellarStatusNotReady": "Service not ready",
+  "stellarNotReadyHint": "The service is not running, so commands and the terminal are unavailable. Tap the button below to start it; the first start still needs a working wireless ADB connection.",
+  "stellarStatusTokenMismatch": "The service credentials do not match this app. Stop and start the service again.",
+  "stellarStatusProtocolMismatch": "An older service version is running; restarting the service replaces it.",
+  "stellarStatusPortTaken": "Port 39187 is held by another program, so the service cannot answer.",
+  "stellarLaunchPortTaken": "Port 39187 is taken by another program, so the service could not start. Free the port and retry.",
+  "stellarLaunchProtocolMismatch": "An older service was found and could not be stopped automatically. Reboot the device, then start the service.",
+  "stellarStartService": "Start service",
+  "stellarLaunching": "Starting service…",
+  "stellarLaunchNoRunner": "Connecting to wireless debugging automatically did not work, so the service could not start. Make sure wireless debugging is on, then try again.",
+  "stellarLaunchLauncherMissing": "The launcher file is missing from the installed package, so the service cannot start.",
+  "stellarLaunchNotAnswering": "The start request was sent, but the service did not answer in time.",
+  "stellarLaunchAwaitingCode": "Enter the six-digit wireless debugging pairing code below; the app connects and starts the service automatically.",
+  "stellarStopService": "Disconnect service",
+  "stellarStopping": "Stopping service…",
+  "stellarStopFailed": "The service did not respond to the disconnect request and may still be running.",
+  "escalationTerminalNeedsAdb": "Not connected to wireless debugging.",
+  "terminalNeedsStellar": "The Stellar service is not running, so the terminal is unavailable. Start it from the Stellar card on the home screen.",
+  "terminalChannelStellarHint": "The terminal runs on the local Stellar privileged service and does not depend on the wireless debugging connection",
+  "terminalChannelAdbHint": "The terminal runs on the wireless ADB pty and stops working when wireless debugging is off",
+  "terminalChannelShizukuHint": "Authorized and launched by Shizuku; the terminal needs no wireless debugging pairing code",
+  "rootManagerPillTooltip": "Choose root manager",
+  "rootManagerTitle": "Root manager",
+  "rootManagerCurrent": "Current",
+  "rootManagerEmpty": "No root manager found.",
+  "rootManagerSwitched": "Switched to {manager}",
+  "rootManagerSaveFailed": "Save failed: {message}",
+  "kernelProfileTitle": "Kernel table",
+  "kernelProfileEntrySubtitle": "Generate kernel parameters for GhostKey and GhostLock",
+  "kernelProfilePageDesc": "When the device kernel is not in the built-in table, generate a profile from its boot.img or an OTA. The profile is kept in the private app storage.",
+  "kernelProfileTabGhostKey": "GhostKey imported",
+  "kernelProfileTabGhostKeyBuiltin": "GhostKey built-in",
+  "kernelProfileTabGhostLock": "GhostLock imported",
+  "kernelProfileTabGhostLockBuiltin": "GhostLock built-in",
+  "kernelProfileImportAction": "Choose image (img / bin / zip)",
+  "kernelProfileImportChangeFile": "Change image",
+  "kernelProfileImportAttachXbl": "xbl_config.img (optional)",
+  "kernelProfileImportAttachUefi": "uefi.img (optional)",
+  "kernelProfileImportAttachVendorBoot": "vendor_boot.img (optional)",
+  "@kernelProfileImportAttachVendorBoot": {
+    "description": "Optional vendor_boot image picker, for MediaTek devices"
+  },
+  "kernelProfileImportPhysLabel": "Physical load address (optional)",
+  "@kernelProfileImportPhysLabel": {
+    "description": "Label of the manual kernel_phys_load input"
+  },
+  "kernelProfileImportPhysHint": "0x80000000",
+  "@kernelProfileImportPhysHint": {
+    "description": "Example value of the physical load address"
+  },
+  "kernelProfileAdvancedTitle": "Advanced parsing options",
+  "@kernelProfileAdvancedTitle": {
+    "description": "Title of the advanced options section"
+  },
+  "kernelProfileAdvancedHint": "Usually leave untouched; re-parse after changing",
+  "@kernelProfileAdvancedHint": {
+    "description": "Shown while the advanced options section is collapsed"
+  },
+  "kernelProfileImportKallsyms": "kallsyms file",
+  "@kernelProfileImportKallsyms": {
+    "description": "Button that picks an external kallsyms text file"
+  },
+  "kernelProfileImportIomem": "iomem file",
+  "@kernelProfileImportIomem": {
+    "description": "Button that picks an external /proc/iomem text file"
+  },
+  "kernelProfileImportRoute": "Route",
+  "@kernelProfileImportRoute": {
+    "description": "Title of the forced-route selector"
+  },
+  "kernelProfileImportRouteAuto": "Auto",
+  "@kernelProfileImportRouteAuto": {
+    "description": "Automatic option in the route selector"
+  },
+  "kernelProfileImportAllowMissing": "Treat missing symbols as optional (emit 0)",
+  "@kernelProfileImportAllowMissing": {
+    "description": "Switch mirroring upstream --allow_missing"
+  },
+  "kernelProfileImportNoDisasm": "Skip disassembly derivation (faster, less precise)",
+  "@kernelProfileImportNoDisasm": {
+    "description": "Switch mirroring upstream --no_disasm"
+  },
+  "kernelProfileImportUrlHint": "OTA link (HTTP/HTTPS)",
+  "kernelProfileImportParseAction": "Parse kernel",
+  "kernelProfileImportNeedInput": "Pick an image or paste a link first",
+  "kernelProfileImportUnsupportedImage": "Unsupported file: only img / bin / zip images or OTA packages are accepted",
+  "kernelProfileImportEmptyFile": "File is empty or unreadable",
+  "kernelProfileImportInsecureHint": "Skip certificate check (for self-signed links)",
+  "kernelProfileProbeReady": "Parsed",
+  "kernelProfileProbeRouteIncomplete": "Route geometry incomplete; this profile cannot reach the write stage:",
+  "@kernelProfileProbeRouteIncomplete": {
+    "description": "Heading shown when the parsed profile is missing route geometry"
+  },
+  "kernelProfileProbeRouteIncompleteHint": "Stage one is attempted only once and refuses a missing field. Fill in the gaps, or switch to a route this profile fully declares in the Route tab.",
+  "@kernelProfileProbeRouteIncompleteHint": {
+    "description": "Advice shown when route geometry is incomplete"
+  },
+  "kernelProfileProbeWarnings": "{count} warnings",
+  "@kernelProfileProbeWarnings": {
+    "description": "Warning count in the parse result",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "kernelProfileProbeWarningsTitle": "Parse warnings",
+  "@kernelProfileProbeWarningsTitle": {
+    "description": "Title of the warning detail dialog"
+  },
+  "kernelProfileProbePhys": "kernel_phys_load",
+  "@kernelProfileProbePhys": {
+    "description": "Key name of the physical load address row"
+  },
+  "kernelProfileProbePhysMissing": "not found",
+  "@kernelProfileProbePhysMissing": {
+    "description": "Value shown when the physical load address was not found"
+  },
+  "kernelProfileProbePhysUnsetHint": "Written as null when unknown; the runtime falls back to a built-in per-SoC constant. If a run reports a bad address, attach xbl_config.img or fill in the physical base.",
+  "@kernelProfileProbePhysUnsetHint": {
+    "description": "What to do when kernel_phys_load could not be recovered"
+  },
+  "kernelProfileAttachTitle": "Optional attachments",
+  "@kernelProfileAttachTitle": {
+    "description": "Title of the attachment section in the import panel"
+  },
+  "kernelProfileAttachHint": "Used to fill in kernel_phys_load; usually not needed",
+  "@kernelProfileAttachHint": {
+    "description": "Shown when the attachment section is collapsed and empty"
+  },
+  "kernelProfileAttachAttachedCount": "Images attached; re-run the parse to apply",
+  "@kernelProfileAttachAttachedCount": {
+    "description": "Shown when the attachment section is collapsed but files are attached"
+  },
+  "kernelProfileAttachAutoHint": "xbl_config, uefi and vendor_boot are extracted from the package as needed; the result lists what was actually extracted.",
+  "@kernelProfileAttachAutoHint": {
+    "description": "Explains that the memory-map partitions come from the package; the result card is authoritative"
+  },
+  "kernelProfileAttachVendorBootHint": "Only needed on MediaTek devices, to supply the DRAM base.",
+  "@kernelProfileAttachVendorBootHint": {
+    "description": "Explains why vendor_boot has to be attached by hand"
+  },
+  "kernelProfileAttachPick": "Choose",
+  "@kernelProfileAttachPick": {
+    "description": "Trailing action text on an attachment row: nothing picked yet"
+  },
+  "kernelProfileAttachReplace": "Replace",
+  "@kernelProfileAttachReplace": {
+    "description": "Trailing action text on an attachment row: already picked"
+  },
+  "kernelProfileProbePayloadParts": "Package partitions",
+  "@kernelProfileProbePayloadParts": {
+    "description": "Label for the partitions extracted from the package"
+  },
+  "kernelProfileProbeAnalysis": "Kernel analysis",
+  "@kernelProfileProbeAnalysis": {
+    "description": "Button that opens the kernel analysis report"
+  },
+  "kernelProfileProbeAnalysisTitle": "Kernel analysis",
+  "@kernelProfileProbeAnalysisTitle": {
+    "description": "Title of the kernel analysis dialog"
+  },
+  "kernelProfileImportTargetGhostLock": "GhostLock",
+  "kernelProfileImportTargetGhostKey": "GhostKey",
+  "kernelProfileInputSourceLocal": "Local image",
+  "kernelProfileInputSourceUrl": "OTA link",
+  "kernelProfileWriteToTarget": "Write to {table}",
+  "@kernelProfileWriteToTarget": {
+    "description": "Primary action after parsing; table is the target kernel table name",
+    "placeholders": {
+      "table": {
+        "type": "String"
+      }
+    }
+  },
+  "kernelProfileProbeFailed": "Parse failed: {reason}",
+  "@kernelProfileProbeFailed": {
+    "description": "Parse failure hint; reason is a technical diagnostic string",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "kernelProfileBtfHint": "The kernel must carry BTF info; third-party ROMs and older devices may lack the struct offsets",
+  "kernelProfilePasteExample": "Paste example",
+  "kernelProfileWhyBtfTitle": "Why is BTF required?",
+  "kernelProfileWhyBtfBody": "The generated profile forges credentials by writing to byte offsets inside struct cred, and those offsets change across kernel versions, so they cannot be hard-coded.\n\nIf the kernel image carries BTF (CONFIG_DEBUG_INFO_BTF), the real layout of task_struct and cred can be read straight from the image. Without BTF, task_cred, task_struct_size and cred_uid cannot be obtained and the profile cannot be generated.\n\nThe link must also support HTTP Range (partial download); otherwise the boot partition cannot be fetched on its own. Vendor OTA images and GKI devices such as Pixel usually satisfy both.",
+  "kernelProfileDialogClose": "Got it",
+  "otaCatalogBrowseAction": "Built-in ROMs",
+  "otaCatalogTitle": "Built-in ROM packages",
+  "otaCatalogSearchHint": "Search device or build",
+  "otaCatalogPickHint": "Tap any version to fill its direct link above",
+  "otaCatalogEmpty": "No matching device or build",
+  "otaCatalogVersionCount": "{count} versions",
+  "@otaCatalogVersionCount": {
+    "description": "Number of versions shown on the right of a device group",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "otaCatalogBrandGoogle": "Google",
+  "otaCatalogBrandRealme": "realme",
+  "kernelProfileDetailTitle": "Kernel parameters",
+  "kernelProfileDetailOverview": "Overview",
+  "kernelProfileDetailOffsets": "Structure offsets",
+  "kernelProfileDetailSymbolOffsets": "Symbol offsets",
+  "kernelProfileDetailSchema": "Schema version",
+  "kernelProfileDetailKernelMajor": "Kernel major",
+  "kernelProfileDetailRaw": "Raw config",
+  "kernelProfileDetailVulnType": "Vulnerability",
+  "kernelProfileDetailPageOffset": "Page offset",
+  "kernelProfileDetailSource": "Source",
+  "kernelProfileDetailCopy": "Copy",
+  "kernelProfileDetailCopied": "Raw config copied",
+  "kernelProfileDetailEmpty": "Content unavailable; the file may have been removed",
+  "kernelProfileEditAction": "Edit",
+  "kernelProfileEditTitle": "Edit kernel parameters",
+  "kernelProfileEditBasicSection": "Basic offsets",
+  "kernelProfileEditAdvancedSection": "Advanced layout",
+  "kernelProfileEditInputHint": "Accepts hex (0x...) or decimal; 64-bit addresses show as unsigned",
+  "kernelProfileEditReleaseLabel": "Kernel release (read-only)",
+  "kernelProfileEditReleaseHint": "release is the exact uname -r match key; changing it disables matching",
+  "kernelProfileEditSource": "Source",
+  "kernelProfileEditWriteBack": "Write back",
+  "kernelProfileEditWriteBackHint": "Overwrite the current user profile",
+  "kernelProfileEditSaveAs": "Save as new profile",
+  "kernelProfileEditSaveAsHint": "Create a new user document; the original stays",
+  "kernelProfileEditExport": "Export to file",
+  "kernelProfileEditExportHint": "Export the edited result as a local .conf",
+  "kernelProfileEditDocument": "Document",
+  "kernelProfileEditSaveFailed": "Save failed",
+  "kernelProfileEditSavedAs": "Saved as {name}",
+  "kernelProfileActiveBadge": "Active",
+  "kernelProfileSetActive": "Set active",
+  "kernelProfileClearActive": "Clear selection",
+  "kernelProfileActivated": "Set as active",
+  "kernelProfileClearedActive": "Automatic matching restored",
+  "kernelProfileEditSaved": "Saved",
+  "kernelProfileEditNoChange": "No changes to save",
+  "kernelProfileEditInvalidField": "Invalid value found",
+  "kernelProfileEditInvalidFields": "Invalid values: {fields}",
+  "kernelProfileEditExportFailed": "Export failed",
+  "kernelProfileEditNotEditable": "Only user-imported profiles can be edited",
+  "kernelProfilePhaseLocate": "Locating OTA package",
+  "kernelProfilePhaseRead": "Downloading image",
+  "kernelProfileBytesProgress": "{done} / {total}",
+  "kernelProfilePhaseParse": "Parsing kernel",
+  "kernelProfilePhaseSave": "Writing profile",
+  "kernelProfilePhaseDone": "Done",
+  "kernelProfileImportSuccess": "Profile generated: {release}",
+  "kernelProfileImportFailed": "Import failed",
+  "kernelProfileErrorCopy": "Copy error",
+  "kernelProfileErrorCopied": "Error copied",
+  "kernelProfileMissingFields": "Missing required fields: {fields}",
+  "kernelProfileImportedSection": "Kernel profiles",
+  "kernelProfileImportedEmpty": "No imported profile yet",
+  "kernelProfileBuiltinEmpty": "No built-in profile",
+  "kernelProfileDeviceKernel": "Device kernel",
+  "kernelProfileEditParams": "Edit parameters",
+  "kernelProfileMyProfilesTitle": "My profiles",
+  "kernelProfileBuiltinTitle": "Built-in profiles",
+  "kernelProfileBuiltinHint": "Bundled with the app, read-only",
+  "kernelProfileTemplateHint": "Blank skeleton for inspecting the field layout; cannot take effect",
+  "@kernelProfileTemplateHint": {
+    "description": "Explanation for the reference templates section"
+  },
+  "kernelProfileMatchesDevice": "Matches this device",
+  "kernelProfileShowMore": "Show more ({count} left)",
+  "kernelProfileStepPick": "Pick profile",
+  "kernelProfileStepReview": "Review source",
+  "kernelProfileStepApply": "Apply",
+  "kernelProfileStepNext": "Next",
+  "kernelProfileStepBack": "Back",
+  "kernelProfileApplyAction": "Apply",
+  "kernelProfileApplied": "Active profile switched",
+  "kernelProfileApplyNotEffective": "Selected profile does not apply to this device kernel and will not be used",
+  "@kernelProfileApplyNotEffective": {
+    "description": "Shown when the applied profile resolves to nothing"
+  },
+  "kernelProfileEditorNotEditable": "This kernel has no editable profile",
+  "@kernelProfileEditorNotEditable": {
+    "description": "Editor body text when the session resolves to nothing"
+  },
+  "kernelProfilePickAgain": "Pick another",
+  "kernelProfileEditAfterApply": "Tune parameters",
+  "kernelProfileEditAfterApplyHint": "Parameters can only be edited once active: finish this step, then open the editor.",
+  "kernelProfilePickHint": "Pick the profile to use. The row marked Active is the one in use now.",
+  "kernelProfileKeySelectHint": "Tap the dot to switch the active profile; without an explicit pick the most recently imported document for this release is used.",
+  "kernelProfileReviewHint": "Confirm the source below. The editor will edit this one after applying.",
+  "kernelProfileDeclaredKernel": "Declared kernel",
+  "kernelProfileReviewMatch": "Matches this device, ready to run",
+  "kernelProfileReviewMismatch": "Does not match this device; the run will be rejected",
+  "kernelProfileGhostKeyEntry": "GhostKey profiles",
+  "kernelProfileGhostLockEntry": "GhostLock profiles",
+  "kernelProfileImportEntry": "Import profile",
+  "kernelImageExport": "Export images",
+  "kernelImageExportCount": "Export images ({count})",
+  "@kernelImageExportCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "kernelImageExportHint": "Save the images extracted during parsing to the phone's Downloads folder for reuse or backup.",
+  "kernelImageExportEmpty": "No image available to export",
+  "kernelImageExportSaved": "Saved {name}",
+  "@kernelImageExportSaved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "kernelImageExportFailed": "Export failed",
+  "kernelProfileRemove": "Remove",
+  "kernelProfileRemoveConfirmTitle": "Remove this profile?",
+  "kernelProfileRemoveConfirmBody": "{release} will be deleted. If no other profile matches this device, you will need to import again.",
+  "kernelProfileErrorEmptyPath": "No file path was provided",
+  "kernelProfileErrorNotFound": "File not found or unreadable",
+  "kernelProfileErrorTooLarge": "File is too large to parse",
+  "kernelProfileErrorNotBootImage": "This is not a boot.img",
+  "kernelProfileErrorDecode": "Failed to decompress the kernel",
+  "kernelProfileErrorIncomplete": "The result was incomplete and was not saved",
+  "kernelProfileErrorIo": "Failed to read or write the file",
+  "kernelProfileErrorNoBtf": "This ROM's kernel has no BTF info, so struct offsets cannot be derived",
+  "kernelProfileErrorBadUrl": "Invalid link; an HTTP or HTTPS address is required",
+  "kernelProfileErrorDownload": "Failed to download or unpack the OTA",
+  "kernelProfileErrorDetail": "Details: {detail}",
+  "kernelProfileErrorOom": "Out of memory while parsing",
+  "kernelProfileErrorUnknown": "Unknown error",
+  "ghostKeyRunResultRunning": "Running",
+  "ghostKeyRunResultSuccess": "Success",
+  "ghostKeyRunResultFailed": "Failed",
+  "ghostKeyRunResultStopped": "Stopped",
+  "ghostKeyRunResultInterrupted": "Interrupted",
+  "ghostKeyDurationSeconds": "{seconds}s",
+  "ghostKeyDurationMinutesSeconds": "{minutes}m {seconds}s",
+  "ghostKeyRunLogTitle": "Run Logs",
+  "ghostKeyRunLogEntrySubtitle": "Review past runs and failure diagnoses",
+  "ghostKeyRunLogCount": "{count} runs · newest first",
+  "ghostKeyRunLogEmpty": "No runs yet",
+  "ghostKeyRunLogExportAll": "Export All",
+  "ghostKeyRunLogExportAllFileName": "run-logs-all.log",
+  "ghostKeyRunLogClearAll": "Clear All Runs",
+  "ghostKeyRunLogCleared": "Run logs cleared",
+  "ghostKeyRunLogDetailTitle": "Run #{runId}",
+  "ghostKeyRunLogCopy": "Copy",
+  "ghostKeyRunLogCopied": "Copied to clipboard",
+  "ghostKeyRunLogSaveAs": "Save As",
+  "ghostKeyRunLogSaved": "Saved",
+  "ghostKeyRunLogDeleteThis": "Delete This Run",
+  "ghostKeyRunLogDiagTitlePrefix": "Diagnosis: {title}",
+  "ghostKeyRunLogDiagCausePrefix": "Possible cause: {cause}",
+  "ghostKeyRunLogDiagSuggestionPrefix": "Suggestion: {suggestion}",
+  "ghostKeyDiagCalibANoSlideCandidateTitle": "KASLR offset solving failed: no trustworthy kernel base address among the candidates",
+  "ghostKeyDiagCalibANoSlideCandidateCause1": "Kernel just finished an OTA / just rebooted; the runtime layout no longer matches the profile assumptions",
+  "ghostKeyDiagCalibANoSlideCandidateCause2": "The imported profile does not match the current kernel (boot.img version mismatch)",
+  "ghostKeyDiagCalibANoSlideCandidateCause3": "Abnormal background load polluted the k_itimer samples",
+  "ghostKeyDiagCalibANoSlideCandidateCause4": "The tracefs sampling window caught no k_itimer records (SELinux blocking / insufficient Shizuku permission / too low background load)",
+  "ghostKeyDiagCalibANoSlideCandidateSuggestion1": "Reboot the device and try once more",
+  "ghostKeyDiagCalibANoSlideCandidateSuggestion2": "Make sure the profile matches the current kernel version (see the kernel version on the device info row)",
+  "ghostKeyDiagCalibANoSlideCandidateSuggestion3": "If it keeps failing, save the run log for investigation",
+  "ghostKeyDiagCalibANoKitimerRecordsTitle": "KASLR offset solving failed: the multi-size probe collected no k_itimer allocation records",
+  "ghostKeyDiagCalibANoKitimerRecordsCause1": "The tracefs kmem_cache_alloc event was never enabled (blocked by SELinux, or abnormal Shizuku authorization / mount)",
+  "ghostKeyDiagCalibANoKitimerRecordsCause2": "The local k_itimer struct size is outside the candidate set 0x108 / 0x100 / 0x110 / 0x118, so no size matched",
+  "ghostKeyDiagCalibANoKitimerRecordsCause3": "System load was too low during sampling, so timer call sites were not triggered enough",
+  "ghostKeyDiagCalibANoKitimerRecordsSuggestion1": "Confirm Shizuku is authorized and tracefs is writable (Settings → Developer options)",
+  "ghostKeyDiagCalibANoKitimerRecordsSuggestion2": "Reboot and retry so that sampling completes within a single boot",
+  "ghostKeyDiagCalibANoKitimerRecordsSuggestion3": "If it still fails, save the run log (including [calib_a] and arm_kmem_cache_alloc lines) for investigation",
+  "ghostKeyDiagCalibATracefsUnusableTitle": "tracefs unavailable: mounting / reading kernel trace events failed",
+  "ghostKeyDiagCalibATracefsUnusableCause1": "The SELinux policy blocked writes to tracefs",
+  "ghostKeyDiagCalibATracefsUnusableCause2": "Shizuku authorization problem (not started, or the permission was revoked)",
+  "ghostKeyDiagCalibATracefsUnusableCause3": "Some ROMs strip the tracefs nodes",
+  "ghostKeyDiagCalibATracefsUnusableSuggestion1": "Confirm Shizuku is running and has granted permission to this app",
+  "ghostKeyDiagCalibATracefsUnusableSuggestion2": "Check whether USB debugging (wireless debugging) is available in Developer options",
+  "ghostKeyDiagCalibATracefsUnusableSuggestion3": "Restart Shizuku and retry; if it still fails, save the log for investigation",
+  "ghostKeyDiagCalibBNoMatchingRecordsTitle": "Page offset solving failed: the base address from calibration A does not match reality",
+  "ghostKeyDiagCalibBNoMatchingRecordsCause1": "The KASLR slide from calibration A is wrong (an upstream error; fix calibration A first)",
+  "ghostKeyDiagCalibBNoMatchingRecordsCause2": "Kernel memory layout changed between the two calibrations",
+  "ghostKeyDiagCalibBNoMatchingRecordsSuggestion1": "Reboot so both calibrations complete within the same boot session",
+  "ghostKeyDiagCalibBNoMatchingRecordsSuggestion2": "Re-run the full pipeline (do not skip the calibration steps)",
+  "ghostKeyDiagCalibBInsufficientSamplesTitle": "Insufficient samples: too few triggered samples to solve the page offset",
+  "ghostKeyDiagCalibBInsufficientSamplesCause1": "Background load was too low, so timer call sites were not triggered enough",
+  "ghostKeyDiagCalibBInsufficientSamplesCause2": "The device just cold-booted and runtime services are not up yet",
+  "ghostKeyDiagCalibBInsufficientSamplesSuggestion1": "Put the device under light use (e.g. play music) and retry",
+  "ghostKeyDiagCalibBInsufficientSamplesSuggestion2": "Just run it again; samples are usually more plentiful the second time",
+  "ghostKeyDiagInjectResidualProcessTitle": "A leftover process from the previous round is still pinning a freed page; injecting again would crash the kernel",
+  "ghostKeyDiagInjectResidualProcessCause1": "The previous round never reached cleanup (force-quit / power loss)",
+  "ghostKeyDiagInjectResidualProcessSuggestion1": "You must reboot before retrying (killing the leftover process does not help)",
+  "ghostKeyDiagInjectRootdNotReadyTitle": "The exploit triggered but the root channel was never established: rootd timed out",
+  "ghostKeyDiagInjectRootdNotReadyCause1": "The device kernel carries a partial backport of the fix, making the UAF window unstable",
+  "ghostKeyDiagInjectRootdNotReadyCause2": "System load skewed the race timing",
+  "ghostKeyDiagInjectRootdNotReadySuggestion1": "Reboot and try once or twice more",
+  "ghostKeyDiagInjectRootdNotReadySuggestion2": "If it times out at the same point every time, the kernel may already be fixed; record the model and kernel version for feedback",
+  "ghostKeyDiagInjectOffsetTableMissingTitle": "Kernel offset table not loaded: injection has no profile data",
+  "ghostKeyDiagInjectOffsetTableMissingCause1": "No profile was imported, or the imported profile file is corrupt",
+  "ghostKeyDiagInjectOffsetTableMissingCause2": "The profile does not match the current kernel and was rejected by the engine",
+  "ghostKeyDiagInjectOffsetTableMissingSuggestion1": "Re-import a profile for this kernel version (extracted from boot.img)",
+  "ghostKeyDiagInjectTaskLeakFailedTitle": "task_struct address leak failed: no matching task_struct slab allocation in the scan window",
+  "ghostKeyDiagInjectTaskLeakFailedCause1": "The task_struct cache size disagrees with sizeof(task_struct) from BTF: the cache is created via kmem_cache_create_usercopy(\"task_struct\", arch_task_struct_size, 0x40, ...), where arch_task_struct_size is a runtime variable that vendors may extend via android_arch_task_struct_size= (up to 0x400)",
+  "ghostKeyDiagInjectTaskLeakFailedCause2": "The kmem_cache_alloc event was never enabled (tracefs not writable / SELinux denied)",
+  "ghostKeyDiagInjectTaskLeakFailedCause3": "A fork landed on a CPU that was not read (scanning covers all real cores, so this should not happen)",
+  "ghostKeyDiagInjectTaskLeakFailedSuggestion1": "Reboot the device and try again",
+  "ghostKeyDiagInjectTaskLeakFailedSuggestion2": "In the log, [task] raw=0 means the event was not enabled; raw>0 with hits=0 means the size window is wrong — save the [task] sizes= line for investigation",
+  "ghostKeyDiagVerifyFailedTitle": "Temporary root verification failed: the su check did not pass after the escalation channel came up",
+  "ghostKeyDiagVerifyFailedCause1": "The credential rewrite during injection was incomplete (the upstream race only partly succeeded)",
+  "ghostKeyDiagVerifyFailedCause2": "The verification subprocess was blocked by SELinux or a system policy",
+  "ghostKeyDiagVerifyFailedSuggestion1": "Reboot and re-run the full pipeline",
+  "ghostKeyDiagVerifyFailedSuggestion2": "Check the SELinux state (Settings → Developer options); do not force it to Permissive",
+  "ghostKeyDiagKsuAlreadyLiveTitle": "The kernel module is already resident: the old module is still in memory, so late-load was skipped",
+  "ghostKeyDiagKsuAlreadyLiveCause1": "The kernel module injected by the previous escalation is still alive",
+  "ghostKeyDiagKsuAlreadyLiveSuggestion1": "Reboot and run again so the manager can see the new takeover",
+  "ghostKeyDiagKsuAlreadyLiveSuggestion2": "If you only want root, there is no need to re-run — you already have temporary root",
+  "ghostKeyDiagKsuModuleAbsentTitle": "KSU late-load failed: the module never appeared in /proc/modules",
+  "ghostKeyDiagKsuModuleAbsentCause1": "The root manager / ksud on the device is too old, so the KMI does not match",
+  "ghostKeyDiagKsuModuleAbsentCause2": "The kernel restricted the module load path",
+  "ghostKeyDiagKsuModuleAbsentSuggestion1": "Update the root manager on the device to the latest version",
+  "ghostKeyDiagKsuModuleAbsentSuggestion2": "Retry once; if it keeps failing, save the log and note the manager version",
+  "ghostKeyDiagKsuKsudMissingTitle": "ksud not found: the selected root manager has no usable ksud",
+  "ghostKeyDiagKsuKsudMissingCause1": "No root manager is installed, or none is selected in the capsule",
+  "ghostKeyDiagKsuKsudMissingCause2": "That manager's ksud is incompatible with this architecture, or its library is corrupted",
+  "ghostKeyDiagKsuKsudMissingSuggestion1": "Install a root manager, select it in the top-right capsule, then re-run the pipeline",
+  "ghostKeyDiagHostShizukuUnavailableTitle": "Shizuku environment problem: the host process cannot start the escalation pipeline",
+  "ghostKeyDiagHostShizukuUnavailableCause1": "The Shizuku service is not running (wireless debugging off or adb not connected)",
+  "ghostKeyDiagHostShizukuUnavailableCause2": "The user denied the Shizuku authorization for this app",
+  "ghostKeyDiagHostShizukuUnavailableSuggestion1": "Open the Shizuku app and make sure the service runs (either wireless debugging or adb)",
+  "ghostKeyDiagHostShizukuUnavailableSuggestion2": "Request authorization again inside this app and allow it",
+  "ghostKeyDiagFallbackExit2Title": "Pipeline terminated (exit=2): KASLR offset solving failed and no known sub-pattern matched",
+  "ghostKeyDiagFallbackExit2Cause1": "Calibration A could not derive a trustworthy kernel base from k_itimer samples (the most common failure point)",
+  "ghostKeyDiagFallbackExit2Cause2": "The current kernel layout disagrees with the selected profile (recent OTA / reboot, or a mismatched profile version, gives wrong timer_link/cred_link offsets)",
+  "ghostKeyDiagFallbackExit2Cause3": "tracefs sampling was interrupted by an environment problem (SELinux blocking / Shizuku authorization lost / abnormal system load)",
+  "ghostKeyDiagFallbackExit2Cause4": "Or this failure is a new variant not yet covered by the diagnoser (exit code 2 but the log string matched no rule)",
+  "ghostKeyDiagFallbackExit2Suggestion1": "Reboot and retry once — KASLR differs on every boot, so a re-run usually solves it",
+  "ghostKeyDiagFallbackExit2Suggestion2": "Make sure you are on the latest build (1.1.5) and the profile was extracted from the device boot.img with a release exactly matching the current kernel",
+  "ghostKeyDiagFallbackExit2Suggestion3": "Do not just retry: save the full contents of the Run Log page (especially lines containing [calib_a] / [calib_b]) to help locate kernel compatibility issues",
+  "ghostKeyDiagFallbackGenericTitle": "Pipeline terminated (exit={exit}): no known failure pattern matched",
+  "ghostKeyDiagFallbackGenericCause1": "The timing-sensitive race window was missed, or the environment failed temporarily",
+  "ghostKeyDiagFallbackGenericSuggestion1": "Do not just retry: copy and save the full contents of the Run Log page to help locate kernel compatibility issues",
+  "ghostKeyDiagFallbackGenericSuggestion2": "After repeated failures, reboot and retry; if it still fails, save the run log for investigation",
+  "settingsFeatureWishTitle": "Feature Wish",
+  "settingsFeatureWishSubtitle": "Submit an issue to request a feature",
+  "featureWishDialogDesc": "Request a feature by opening an issue on GitHub.",
+  "featureWishIssueButton": "Submit a Feature Issue",
+  "featureWishNetworkTip": "Please open it with a proper network environment"
+}
