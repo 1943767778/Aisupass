@@ -1,3 +1,5 @@
+import 'package:Aisupass/features/update/data/datasources/update_query_datasource.dart';
+import 'package:Aisupass/features/update/domain/enums/update_check_failure.dart';
 import 'package:Aisupass/features/update/domain/models/app_update.dart';
 import 'package:Aisupass/features/update/presentation/providers/update_download_provider.dart';
 import 'package:Aisupass/features/update/presentation/providers/update_query_provider.dart';
@@ -33,9 +35,15 @@ class UpdateCheckController {
 
     // 每次都重新拉取，避免拿到上一次检查的缓存。
     _ref.invalidate(latestUpdateProvider);
-    final AppUpdate latest = await _ref.read(latestUpdateProvider.future);
-    return latest.isNewerThan(version: _version, buildNumber: _buildNumber)
-        ? latest
-        : null;
+    try {
+      final AppUpdate latest = await _ref.read(latestUpdateProvider.future);
+      return latest.isNewerThan(version: _version, buildNumber: _buildNumber)
+          ? latest
+          : null;
+    } on UpdateCheckException catch (error) {
+      // 仓库尚未发布 Release 不是错误，静默当作「已是最新」。
+      if (error.failure == UpdateCheckFailure.noRelease) return null;
+      rethrow;
+    }
   }
 }

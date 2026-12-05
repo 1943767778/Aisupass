@@ -32,7 +32,7 @@
   </tr>
 </table>
 
-> 本项目基于 [dugongzi/Aisupass](https://github.com/dugongzi/Aisupass) 二次开发，在原版基础上增加 Shizuku 授权方式、应用内更新等改动，仍按 GPL-3.0 分发并保留原作者版权声明。
+> **作者：王靖博**。本项目基于 [dugongzi/Aisupass](https://github.com/dugongzi/Aisupass) 二次开发，在原版基础上增加 Shizuku 授权方式、应用内更新等改动，仍按 GPL-3.0 分发并保留原作者版权声明。
 
 ## 功能
 

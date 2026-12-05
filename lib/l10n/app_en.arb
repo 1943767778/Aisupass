@@ -7,6 +7,7 @@
   "settingsAppearanceSection": "Appearance",
   "settingsAboutSection": "About",
   "settingsAboutVersionTitle": "Version",
+  "settingsAboutAuthorTitle": "Author",
   "updateCheckTitle": "Check for Updates",
   "updateCurrentVersion": "Current version {version} ({buildNumber})",
   "@updateCurrentVersion": {

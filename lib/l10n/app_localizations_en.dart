@@ -31,6 +31,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsAboutVersionTitle => 'Version';
 
   @override
+  String get settingsAboutAuthorTitle => 'Author';
+
+  @override
   String get updateCheckTitle => 'Check for Updates';
 
   @override

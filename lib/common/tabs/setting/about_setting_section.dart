@@ -33,6 +33,12 @@ class AboutSettingSection extends HookWidget {
           value: info == null ? null : AppVersion.display(info),
         ),
         const _AboutDivider(),
+        _AboutRow(
+          icon: Icons.person_outline_rounded,
+          title: context.l10n.settingsAboutAuthorTitle,
+          value: '王靖博',
+        ),
+        const _AboutDivider(),
         const UpdateCheckRow(),
         const _AboutDivider(),
         _AboutRow(

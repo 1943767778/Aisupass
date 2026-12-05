@@ -234,8 +234,10 @@ List<ChatToolDefinition> chatTools(Ref ref) => <ChatToolDefinition>[
   ...coolapkTools(ref),
   ...escalationQueryTools(ref),
   ...escalationActionTools(ref),
-  ...ghostKeyTools(ref),
+  // DirtyFrag 与 Ghost 系工具同为一等选项，注册顺序也把 DirtyFrag 放在前面，
+  // 避免模型只因为列表顺序而偏向 Ghost。
   ...dirtyFragTools(ref),
+  ...ghostKeyTools(ref),
   ...ghostLockTools(ref),
   ...ghostLockProfileTools(ref),
   ...kernelProfileTools(ref),

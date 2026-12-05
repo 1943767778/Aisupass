@@ -8,4 +8,7 @@ enum UpdateCheckFailure {
 
   /// 响应不是 JSON 对象，或缺少 `tag_name`。
   invalidResponse,
+
+  /// 仓库还没有发布任何 Release（GitHub 返回 404），按「已是最新」处理。
+  noRelease,
 }

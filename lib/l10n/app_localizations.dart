@@ -140,6 +140,12 @@ abstract class AppLocalizations {
   /// **'版本'**
   String get settingsAboutVersionTitle;
 
+  /// 设置页关于分组-作者行标题
+  ///
+  /// In zh, this message translates to:
+  /// **'作者'**
+  String get settingsAboutAuthorTitle;
+
   /// 设置页关于分组-检查更新入口
   ///
   /// In zh, this message translates to:

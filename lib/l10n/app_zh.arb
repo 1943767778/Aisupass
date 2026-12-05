@@ -25,6 +25,10 @@
     "description": "设置页分组标题-关于"
   },
   "settingsAboutVersionTitle": "版本",
+  "settingsAboutAuthorTitle": "作者",
+  "@settingsAboutAuthorTitle": {
+    "description": "设置页关于分组-作者行标题"
+  },
   "@settingsAboutVersionTitle": {
     "description": "设置页关于分组-当前版本号"
   },

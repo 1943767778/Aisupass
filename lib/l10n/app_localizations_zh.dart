@@ -31,6 +31,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsAboutVersionTitle => '版本';
 
   @override
+  String get settingsAboutAuthorTitle => '作者';
+
+  @override
   String get updateCheckTitle => '检查更新';
 
   @override

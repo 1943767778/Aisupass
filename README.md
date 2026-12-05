@@ -32,7 +32,7 @@
   </tr>
 </table>
 
-> Based on [dugongzi/Aisupass](https://github.com/dugongzi/Aisupass). This fork adds Shizuku authorization and in-app updates; distributed under GPL-3.0 with the original author's copyright notices retained.
+> **Author: Wang Jingbo (王靖博)**. Based on [dugongzi/Aisupass](https://github.com/dugongzi/Aisupass). This fork adds Shizuku authorization and in-app updates; distributed under GPL-3.0 with the original author's copyright notices retained.
 
 ## Capabilities
 
